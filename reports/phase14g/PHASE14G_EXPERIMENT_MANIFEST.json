@@ -1,0 +1,197 @@
+{
+  "phase": "14G",
+  "status": "TECHNICAL_PASS",
+  "report_label": "SIMULATION ONLY",
+  "generated_at": "2026-12-27T21:45:07.879203+07:00",
+  "experiment_count": 18,
+  "scenario_count": 3,
+  "expected_sessions_per_scenario": 6,
+  "expected_stops_per_scenario": 25,
+  "waiting_cost_per_min": 150,
+  "solver": "Google OR-Tools RoutingModel",
+  "audit_errors": [],
+  "scenario_summary": [
+    {
+      "scenario": "low_75pct",
+      "sessions": 6,
+      "feasible_sessions": 6,
+      "stops_total": 25,
+      "stops_served": 25,
+      "route_rows": 25,
+      "vehicle_shift_rows": 10,
+      "vehicle_stops": 25,
+      "vehicles_used_across_sessions": 3,
+      "vehicle_ids_used": "VEH001;VEH002;VEH003",
+      "total_distance_km": 129.539,
+      "distance_cost_idr": 424924,
+      "fixed_cost_idr": 611250,
+      "estimated_total_cost_idr": 1036174,
+      "total_wait_min": 0,
+      "waiting_cost_idr": 0,
+      "objective_cost_idr_equivalent": 1036174,
+      "cost_reconciled": true,
+      "audit_errors": 0
+    },
+    {
+      "scenario": "medium_100pct",
+      "sessions": 6,
+      "feasible_sessions": 6,
+      "stops_total": 25,
+      "stops_served": 25,
+      "route_rows": 25,
+      "vehicle_shift_rows": 10,
+      "vehicle_stops": 25,
+      "vehicles_used_across_sessions": 3,
+      "vehicle_ids_used": "VEH001;VEH002;VEH003",
+      "total_distance_km": 129.539,
+      "distance_cost_idr": 424924,
+      "fixed_cost_idr": 815000,
+      "estimated_total_cost_idr": 1239924,
+      "total_wait_min": 0,
+      "waiting_cost_idr": 0,
+      "objective_cost_idr_equivalent": 1239924,
+      "cost_reconciled": true,
+      "audit_errors": 0
+    },
+    {
+      "scenario": "high_150pct",
+      "sessions": 6,
+      "feasible_sessions": 6,
+      "stops_total": 25,
+      "stops_served": 25,
+      "route_rows": 25,
+      "vehicle_shift_rows": 9,
+      "vehicle_stops": 25,
+      "vehicles_used_across_sessions": 3,
+      "vehicle_ids_used": "VEH001;VEH002;VEH004",
+      "total_distance_km": 129.04,
+      "distance_cost_idr": 462141,
+      "fixed_cost_idr": 1185000,
+      "estimated_total_cost_idr": 1647141,
+      "total_wait_min": 0,
+      "waiting_cost_idr": 0,
+      "objective_cost_idr_equivalent": 1647141,
+      "cost_reconciled": true,
+      "audit_errors": 0
+    }
+  ],
+  "files": [
+    {
+      "path": "reports/phase14g/PHASE14G_SCENARIO_COMPARISON.csv",
+      "sha256": "cc68f75eedd7039292d3b96c57afde1d3fb69e2ac16eda4e92daac3ca2e4f63f",
+      "size_bytes": 634
+    },
+    {
+      "path": "reports/phase14g/PHASE14G_RESULTS_COMPARISON.csv",
+      "sha256": "1bce89b879488ada459c9081be1bcad2cbd37507dcb6daf7b1453b2c916185f6",
+      "size_bytes": 2820
+    },
+    {
+      "path": "reports/phase14g/PHASE14G_FINAL_EXPERIMENT_REPORT.md",
+      "sha256": "5b50e881a831c7da5f407ca9c8300a75aebf7966c681e2249ebef4dafa9e27ab",
+      "size_bytes": 3842
+    },
+    {
+      "path": "reports/phase14g/low_75pct/phase14g_session_summary.csv",
+      "sha256": "83f52e8dda41b969084ec1df853b3eeb643d9ef50c31f5bdf734fc73048e0529",
+      "size_bytes": 1070
+    },
+    {
+      "path": "reports/phase14g/low_75pct/phase14g_vehicle_shift_summary.csv",
+      "sha256": "0ba9669739243a74feddb8dd992c19d7017b16cea6b61a6dc3fce5c09b5ba231",
+      "size_bytes": 1804
+    },
+    {
+      "path": "reports/phase14g/low_75pct/phase14g_route_plan.csv",
+      "sha256": "52ce58aa7f0d2bb1053fff883bc2736c034971da7ebefbaf89bab240f807f030",
+      "size_bytes": 4994
+    },
+    {
+      "path": "reports/phase14g/low_75pct/phase14g_run_metadata.json",
+      "sha256": "45916e1f1ac1756206719439a57672bf63d396c21b2f4bb2d55fb7b67e41cce6",
+      "size_bytes": 1016
+    },
+    {
+      "path": "reports/phase14g/medium_100pct/phase14g_session_summary.csv",
+      "sha256": "c69aaac9734f2631a411a6ba55fa1e9fb90b7c472df1b3cf11ae9531ac5e2612",
+      "size_bytes": 1070
+    },
+    {
+      "path": "reports/phase14g/medium_100pct/phase14g_vehicle_shift_summary.csv",
+      "sha256": "6a6c78b4c67c680e3611ac8dcf2a820e0e835787090aecdfe059ba1309e6610e",
+      "size_bytes": 1809
+    },
+    {
+      "path": "reports/phase14g/medium_100pct/phase14g_route_plan.csv",
+      "sha256": "52ce58aa7f0d2bb1053fff883bc2736c034971da7ebefbaf89bab240f807f030",
+      "size_bytes": 4994
+    },
+    {
+      "path": "reports/phase14g/medium_100pct/phase14g_run_metadata.json",
+      "sha256": "885b7aa71a77c257bbd03febb1c44ddf9d26ef70cdea9338b19729ea25c764ae",
+      "size_bytes": 1024
+    },
+    {
+      "path": "reports/phase14g/high_150pct/phase14g_session_summary.csv",
+      "sha256": "6e6e9019f73b034bdf3ed6a006da69164aa4f932265d3064c12affde8045413c",
+      "size_bytes": 1067
+    },
+    {
+      "path": "reports/phase14g/high_150pct/phase14g_vehicle_shift_summary.csv",
+      "sha256": "be6b4a9b6652512a2c1567c67b2859e89c9627f885990a8529e45308a6c3c287",
+      "size_bytes": 1664
+    },
+    {
+      "path": "reports/phase14g/high_150pct/phase14g_route_plan.csv",
+      "sha256": "86addc749bcbf99eb311308ed4b20dcbe6544f343a3f1d267e1032388328117c",
+      "size_bytes": 5016
+    },
+    {
+      "path": "reports/phase14g/high_150pct/phase14g_run_metadata.json",
+      "sha256": "73dad7e037652cd0c811e793f04b59db76006757c436fbc86544dd9b5340c3e5",
+      "size_bytes": 1020
+    },
+    {
+      "path": "data/samples/phase14_bekasi_pilot/phase14g_inputs/vehicle_shift_availability_template.csv",
+      "sha256": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97",
+      "size_bytes": 12556
+    },
+    {
+      "path": "data/samples/phase14_bekasi_pilot/phase14g_inputs/phase14g_cost_sensitivity.csv",
+      "sha256": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+      "size_bytes": 903
+    },
+    {
+      "path": "data/samples/phase14_bekasi_pilot/phase14g_inputs/travel_matrix_estimated.csv",
+      "sha256": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+      "size_bytes": 31928
+    },
+    {
+      "path": "data/samples/phase14_bekasi_pilot/phase14g_inputs/travel_matrix_by_vehicle_type.csv",
+      "sha256": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+      "size_bytes": 112961
+    },
+    {
+      "path": "data/samples/phase14_bekasi_pilot/phase14g_inputs/delivery_stops.csv",
+      "sha256": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+      "size_bytes": 4097
+    },
+    {
+      "path": "data/samples/phase14_bekasi_pilot/phase14g_inputs/time_windows.csv",
+      "sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+      "size_bytes": 7402
+    },
+    {
+      "path": "data/samples/phase14_bekasi_pilot/phase14g_inputs/phase14g_metadata.json",
+      "sha256": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+      "size_bytes": 1173
+    }
+  ],
+  "limitations": [
+    "SIMULATION ONLY; not company operational data.",
+    "Estimated synthetic OD matrix, not verified road routing.",
+    "Fixed costs and vehicle availability are assumptions.",
+    "Feasible solutions do not prove global optimality.",
+    "No automatic dispatch is enabled."
+  ]
+}

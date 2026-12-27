@@ -1,0 +1,4 @@
+﻿scenario,sessions,feasible_sessions,stops_total,stops_served,route_rows,vehicle_shift_rows,vehicle_stops,vehicles_used_across_sessions,vehicle_ids_used,total_distance_km,distance_cost_idr,fixed_cost_idr,estimated_total_cost_idr,total_wait_min,waiting_cost_idr,objective_cost_idr_equivalent,cost_reconciled,audit_errors
+low_75pct,6,6,25,25,25,10,25,3,VEH001;VEH002;VEH003,129.539,424924,611250,1036174,0,0,1036174,True,0
+medium_100pct,6,6,25,25,25,10,25,3,VEH001;VEH002;VEH003,129.539,424924,815000,1239924,0,0,1239924,True,0
+high_150pct,6,6,25,25,25,9,25,3,VEH001;VEH002;VEH004,129.04,462141,1185000,1647141,0,0,1647141,True,0

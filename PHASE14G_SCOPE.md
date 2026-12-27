@@ -1,0 +1,1 @@
+Phase 14G add-on scope: dataset generation and structural validation only. A true OR-Tools multi-shift solver is gated on confirmed per-session vehicle availability and fixed/shift costs. All inputs are SIMULATION ONLY. The OD matrix is complete structurally but estimated for unobserved arcs; it is not a verified road matrix.
