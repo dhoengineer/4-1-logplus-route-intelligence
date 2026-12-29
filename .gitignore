@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.py[cod]
+.env
+*.db
+*.db-shm
+*.db-wal
+.streamlit/secrets.toml
+
+# Phase 12 security: keep secrets and operational data out of Git
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+backups/
+logs/
+data/real/
+
+# BEGIN LOGPLUS DASHBOARD OUTPUTS
+/reports/dashboard_runs/
+# END LOGPLUS DASHBOARD OUTPUTS

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc">
+  <title>4-1 LOGPLUS · Route Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-row">
+        <div class="brand-mark">4-1</div>
+        <div>
+          <div class="brand-name">LOGPLUS</div>
+          <div class="brand-subtitle">Route Intelligence</div>
+        </div>
+      </div>
+
+      <div class="environment-chip"><span class="status-dot"></span> Simulation Data · Bekasi Pilot</div>
+
+      <section class="control-section">
+        <div class="section-heading">Planning session</div>
+        <label class="field-label" for="sessionSelect">Delivery session</label>
+        <select id="sessionSelect" class="control-input"><option>Loading sessions...</option></select>
+        <div id="sessionMeta" class="field-help">Bekasi Pilot · simulation dataset</div>
+      </section>
+
+      <section class="control-section">
+        <div class="section-heading">Stress test</div>
+        <div class="range-control">
+          <div class="range-heading"><label for="travelMultiplier">Travel-time multiplier</label><output id="travelValue">1.00×</output></div>
+          <input id="travelMultiplier" type="range" min="1" max="2.5" step="0.05" value="1">
+          <div class="range-scale"><span>Baseline</span><span>+150%</span></div>
+        </div>
+        <div class="range-control">
+          <div class="range-heading"><label for="capacityPercent">Vehicle capacity</label><output id="capacityValue">100%</output></div>
+          <input id="capacityPercent" type="range" min="50" max="100" step="5" value="100">
+          <div class="range-scale"><span>50%</span><span>100%</span></div>
+        </div>
+        <div class="range-control">
+          <div class="range-heading"><label for="deadlineReduction">Deadline tightening</label><output id="deadlineValue">0 min</output></div>
+          <input id="deadlineReduction" type="range" min="0" max="90" step="5" value="0">
+          <div class="range-scale"><span>No change</span><span>90 min</span></div>
+          <div class="field-help">Applies to time-window stops. Date-only stops remain full-day.</div>
+        </div>
+      </section>
+
+      <section class="control-section">
+        <div class="section-heading">Fleet availability</div>
+        <div id="vehicleToggles" class="vehicle-toggles"><div class="muted">Loading fleet...</div></div>
+      </section>
+
+      <section class="control-section compact-fields">
+        <div class="section-heading">Solver settings</div>
+        <label class="field-label" for="timeLimit">Search time limit</label>
+        <div class="input-suffix"><input id="timeLimit" class="control-input" type="number" min="1" max="120" value="20"><span>sec</span></div>
+        <label class="field-label" for="costScenario">Fixed-cost scenario</label>
+        <select id="costScenario" class="control-input">
+          <option value="medium_100pct" selected>Medium · 100%</option>
+          <option value="baseline">Baseline</option>
+          <option value="low_75pct">Low · 75%</option>
+          <option value="high_150pct">High · 150%</option>
+        </select>
+      </section>
+
+      <div class="sidebar-actions">
+        <button id="runButton" class="button button-primary button-full"><span class="button-label">Run Optimization</span><span class="button-spinner" hidden></span></button>
+        <div class="solver-note">Runs the Phase 14G OR-Tools solver on an isolated copy of the selected session.</div>
+      </div>
+      <div class="sidebar-footer"><span id="apiStatus" class="api-status-dot"></span><span id="apiStatusText">Checking backend</span><span class="footer-version">v1.0</span></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <div class="breadcrumb">OPERATIONS <span>/</span> ROUTE PLANNING</div>
+          <h1>Route planning</h1>
+          <p class="topbar-subtitle">Multi-shift vehicle routing with capacity and receiving-window constraints.</p>
+        </div>
+        <div class="topbar-actions">
+          <span class="simulation-badge">SIMULATION ONLY</span>
+          <button id="exportButton" class="button button-secondary" disabled>Export route CSV</button>
+        </div>
+      </header>
+
+      <div id="alertArea" class="alert-area" hidden></div>
+
+      <section class="kpi-grid" aria-label="Optimization summary">
+        <article class="kpi-card"><div class="kpi-label">Status</div><div id="kpiStatus" class="kpi-value"><span class="status-pill status-idle">Not run</span></div><div class="kpi-foot">Solver result</div></article>
+        <article class="kpi-card"><div class="kpi-label">Estimated cost</div><div id="kpiCost" class="kpi-value numeric">—</div><div class="kpi-foot">IDR · distance + fixed</div></article>
+        <article class="kpi-card"><div class="kpi-label">Total distance</div><div id="kpiDistance" class="kpi-value numeric">—</div><div class="kpi-foot">Route distance</div></article>
+        <article class="kpi-card"><div class="kpi-label">Vehicles used</div><div id="kpiVehicles" class="kpi-value numeric">—</div><div class="kpi-foot">Physical vehicles</div></article>
+        <article class="kpi-card"><div class="kpi-label">Stops served</div><div id="kpiStops" class="kpi-value numeric">—</div><div class="kpi-foot">Completed stops</div></article>
+        <article class="kpi-card"><div class="kpi-label">Waiting time</div><div id="kpiWaiting" class="kpi-value numeric">—</div><div class="kpi-foot">Total minutes</div></article>
+      </section>
+
+      <section class="primary-grid">
+        <article class="panel map-panel">
+          <div class="panel-header">
+            <div><h2>Route map</h2><p>Depot, stop sequence and vehicle route connectors · schematic, not navigation geometry</p></div>
+            <div id="mapSessionBadge" class="panel-meta">Bekasi Pilot</div>
+          </div>
+          <div id="routeMap" class="route-map"></div>
+          <div id="vehicleLegend" class="map-legend"><span class="muted">Run optimization to display assigned routes.</span></div>
+        </article>
+        <div class="side-panels">
+          <article class="panel capacity-panel">
+            <div class="panel-header"><div><h2>Vehicle utilization</h2><p>Load per vehicle shift</p></div></div>
+            <div id="capacityList" class="capacity-list"><div class="empty-state small">Utilization appears after optimization.</div></div>
+          </article>
+          <article class="panel run-panel">
+            <div class="panel-header"><div><h2>Run details</h2><p>Current optimization</p></div></div>
+            <div id="runDetails" class="run-details"><div class="empty-state small">No run selected.</div></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel schedule-panel">
+        <div class="panel-header"><div><h2>Stop schedule</h2><p>Service order, arrival time and deadline slack</p></div><span id="scheduleCount" class="panel-meta">No route</span></div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Sequence</th><th>Stop</th><th>Vehicle</th><th>Arrival</th><th>Service start</th><th>Service end</th><th>Latest finish</th><th>Slack</th></tr></thead>
+            <tbody id="scheduleBody"><tr><td colspan="8" class="empty-table">Run an optimization to see the stop schedule.</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel editor-panel">
+        <div class="panel-header editor-header">
+          <div><h2>Delivery stop editor</h2><p>Edit the selected session before running the solver. Changes are temporary and do not modify the source dataset.</p></div>
+          <div class="editor-actions">
+            <a id="templateLink" class="button button-quiet" href="#">CSV template</a>
+            <label class="button button-secondary upload-label" for="csvUpload">Upload CSV<input id="csvUpload" type="file" accept=".csv,text/csv" hidden></label>
+            <button id="addStopButton" class="button button-secondary">Add stop</button>
+            <button id="resetStopsButton" class="button button-quiet">Reset edits</button>
+          </div>
+        </div>
+        <div id="editorMessage" class="editor-message" hidden></div>
+        <div class="table-wrap editor-table-wrap">
+          <table class="data-table editor-table">
+            <thead><tr><th>Stop ID</th><th>Location</th><th>Weight kg</th><th>Volume m³</th><th>Service min</th><th>Window type</th><th>Receiving window</th><th></th></tr></thead>
+            <tbody id="stopsTableBody"><tr><td colspan="8" class="empty-table">Select a session to load stops.</td></tr></tbody>
+          </table>
+        </div>
+        <div class="editor-footer"><span id="stopCountLabel">— stops</span><span>Dates and times use Asia/Jakarta.</span></div>
+      </section>
+
+      <footer class="page-footer"><span>4-1 LOGPLUS Route Intelligence</span><span>Phase 14G/14H optimizer · Simulation data only · Advisory output</span></footer>
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
