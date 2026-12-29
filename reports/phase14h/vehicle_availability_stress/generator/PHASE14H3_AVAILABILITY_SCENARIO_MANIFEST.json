@@ -1,0 +1,457 @@
+{
+  "phase": "14H.3",
+  "status": "GENERATOR_PASS",
+  "report_label": "SIMULATION ONLY",
+  "generated_at_utc": "2026-12-28T02:26:47.010849+00:00",
+  "source_input_dir": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14g_inputs",
+  "output_root": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h_inputs\\vehicle_availability_stress",
+  "source_availability_rows": 48,
+  "scenario_count": 4,
+  "method": "Retain all 48 candidate rows and all four vehicle IDs per session; disable the selected vehicle by setting both capacity dimensions to zero for its 12 shift rows.",
+  "why_capacity_zero": "The Phase 14G optimizer requires exactly four candidate vehicle IDs per session. Removing rows fails its candidate-count precondition. Zero capacity preserves schema and candidates while preventing the disabled vehicle from carrying positive-demand stops.",
+  "assumptions": [
+    "Every delivery stop has positive weight or volume demand; generator validates this precondition.",
+    "A vehicle with zero kg and zero m3 capacity cannot serve any positive-demand stop.",
+    "All results remain SIMULATION ONLY and do not describe actual fleet availability."
+  ],
+  "scenario_summaries": [
+    {
+      "scenario_id": "vehicle_veh001_unavailable",
+      "unavailable_vehicle_id": "VEH001",
+      "unavailable_vehicle_type": "Blind Van",
+      "sessions": 6,
+      "availability_rows_total": 48,
+      "candidate_vehicles_per_session": 4,
+      "vehicle_shift_rows_disabled": 12,
+      "capacity_kg_after": 0,
+      "capacity_m3_after": 0,
+      "report_label": "SIMULATION ONLY",
+      "availability_file_source_sha256": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97",
+      "availability_file_scenario_sha256": "7f6a8b28a6ec07f441a3c83b2fe893053c736d9e30fe956d5ac31e8c42f1e873",
+      "non_availability_files_unchanged": true,
+      "file_audit": [
+        {
+          "relative_path": "delivery_stops.csv",
+          "source_sha256": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+          "scenario_sha256": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "locations.csv",
+          "source_sha256": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+          "scenario_sha256": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "observed_route_legs.csv",
+          "source_sha256": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+          "scenario_sha256": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_build_report.md",
+          "source_sha256": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+          "scenario_sha256": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_cost_sensitivity.csv",
+          "source_sha256": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+          "scenario_sha256": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_metadata.json",
+          "source_sha256": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+          "scenario_sha256": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_validation_report.json",
+          "source_sha256": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+          "scenario_sha256": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "sessions.csv",
+          "source_sha256": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+          "scenario_sha256": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "time_windows.csv",
+          "source_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+          "scenario_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "travel_matrix_by_vehicle_type.csv",
+          "source_sha256": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+          "scenario_sha256": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "travel_matrix_estimated.csv",
+          "source_sha256": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+          "scenario_sha256": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "vehicle_master.csv",
+          "source_sha256": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+          "scenario_sha256": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "vehicle_shift_availability_template.csv",
+          "source_sha256": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97",
+          "scenario_sha256": "7f6a8b28a6ec07f441a3c83b2fe893053c736d9e30fe956d5ac31e8c42f1e873",
+          "identical_to_source": false,
+          "transformed_file": true
+        }
+      ]
+    },
+    {
+      "scenario_id": "vehicle_veh002_unavailable",
+      "unavailable_vehicle_id": "VEH002",
+      "unavailable_vehicle_type": "Pick Up Box (L300)",
+      "sessions": 6,
+      "availability_rows_total": 48,
+      "candidate_vehicles_per_session": 4,
+      "vehicle_shift_rows_disabled": 12,
+      "capacity_kg_after": 0,
+      "capacity_m3_after": 0,
+      "report_label": "SIMULATION ONLY",
+      "availability_file_source_sha256": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97",
+      "availability_file_scenario_sha256": "d125104161c7bba747952eb57add459241e03708deb72dba8753fca2eca7886e",
+      "non_availability_files_unchanged": true,
+      "file_audit": [
+        {
+          "relative_path": "delivery_stops.csv",
+          "source_sha256": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+          "scenario_sha256": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "locations.csv",
+          "source_sha256": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+          "scenario_sha256": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "observed_route_legs.csv",
+          "source_sha256": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+          "scenario_sha256": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_build_report.md",
+          "source_sha256": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+          "scenario_sha256": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_cost_sensitivity.csv",
+          "source_sha256": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+          "scenario_sha256": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_metadata.json",
+          "source_sha256": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+          "scenario_sha256": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_validation_report.json",
+          "source_sha256": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+          "scenario_sha256": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "sessions.csv",
+          "source_sha256": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+          "scenario_sha256": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "time_windows.csv",
+          "source_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+          "scenario_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "travel_matrix_by_vehicle_type.csv",
+          "source_sha256": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+          "scenario_sha256": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "travel_matrix_estimated.csv",
+          "source_sha256": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+          "scenario_sha256": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "vehicle_master.csv",
+          "source_sha256": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+          "scenario_sha256": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "vehicle_shift_availability_template.csv",
+          "source_sha256": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97",
+          "scenario_sha256": "d125104161c7bba747952eb57add459241e03708deb72dba8753fca2eca7886e",
+          "identical_to_source": false,
+          "transformed_file": true
+        }
+      ]
+    },
+    {
+      "scenario_id": "vehicle_veh003_unavailable",
+      "unavailable_vehicle_id": "VEH003",
+      "unavailable_vehicle_type": "Light Truck Box (CDE 4 Roda)",
+      "sessions": 6,
+      "availability_rows_total": 48,
+      "candidate_vehicles_per_session": 4,
+      "vehicle_shift_rows_disabled": 12,
+      "capacity_kg_after": 0,
+      "capacity_m3_after": 0,
+      "report_label": "SIMULATION ONLY",
+      "availability_file_source_sha256": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97",
+      "availability_file_scenario_sha256": "624dc1be556a8d224e705d38179af92e7bef7ffe3ed6b2bf7c25004fbeaa6454",
+      "non_availability_files_unchanged": true,
+      "file_audit": [
+        {
+          "relative_path": "delivery_stops.csv",
+          "source_sha256": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+          "scenario_sha256": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "locations.csv",
+          "source_sha256": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+          "scenario_sha256": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "observed_route_legs.csv",
+          "source_sha256": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+          "scenario_sha256": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_build_report.md",
+          "source_sha256": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+          "scenario_sha256": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_cost_sensitivity.csv",
+          "source_sha256": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+          "scenario_sha256": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_metadata.json",
+          "source_sha256": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+          "scenario_sha256": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_validation_report.json",
+          "source_sha256": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+          "scenario_sha256": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "sessions.csv",
+          "source_sha256": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+          "scenario_sha256": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "time_windows.csv",
+          "source_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+          "scenario_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "travel_matrix_by_vehicle_type.csv",
+          "source_sha256": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+          "scenario_sha256": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "travel_matrix_estimated.csv",
+          "source_sha256": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+          "scenario_sha256": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "vehicle_master.csv",
+          "source_sha256": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+          "scenario_sha256": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "vehicle_shift_availability_template.csv",
+          "source_sha256": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97",
+          "scenario_sha256": "624dc1be556a8d224e705d38179af92e7bef7ffe3ed6b2bf7c25004fbeaa6454",
+          "identical_to_source": false,
+          "transformed_file": true
+        }
+      ]
+    },
+    {
+      "scenario_id": "vehicle_veh004_unavailable",
+      "unavailable_vehicle_id": "VEH004",
+      "unavailable_vehicle_type": "Medium Truck Box (CDD 6 Roda)",
+      "sessions": 6,
+      "availability_rows_total": 48,
+      "candidate_vehicles_per_session": 4,
+      "vehicle_shift_rows_disabled": 12,
+      "capacity_kg_after": 0,
+      "capacity_m3_after": 0,
+      "report_label": "SIMULATION ONLY",
+      "availability_file_source_sha256": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97",
+      "availability_file_scenario_sha256": "d8f8e6c9ed8d43b632cf6b3dc7c98ea2c0c7efeae1d58b55ce2ad3f9aaef085b",
+      "non_availability_files_unchanged": true,
+      "file_audit": [
+        {
+          "relative_path": "delivery_stops.csv",
+          "source_sha256": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+          "scenario_sha256": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "locations.csv",
+          "source_sha256": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+          "scenario_sha256": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "observed_route_legs.csv",
+          "source_sha256": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+          "scenario_sha256": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_build_report.md",
+          "source_sha256": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+          "scenario_sha256": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_cost_sensitivity.csv",
+          "source_sha256": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+          "scenario_sha256": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_metadata.json",
+          "source_sha256": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+          "scenario_sha256": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "phase14g_validation_report.json",
+          "source_sha256": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+          "scenario_sha256": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "sessions.csv",
+          "source_sha256": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+          "scenario_sha256": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "time_windows.csv",
+          "source_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+          "scenario_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "travel_matrix_by_vehicle_type.csv",
+          "source_sha256": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+          "scenario_sha256": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "travel_matrix_estimated.csv",
+          "source_sha256": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+          "scenario_sha256": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "vehicle_master.csv",
+          "source_sha256": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+          "scenario_sha256": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+          "identical_to_source": true,
+          "transformed_file": false
+        },
+        {
+          "relative_path": "vehicle_shift_availability_template.csv",
+          "source_sha256": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97",
+          "scenario_sha256": "d8f8e6c9ed8d43b632cf6b3dc7c98ea2c0c7efeae1d58b55ce2ad3f9aaef085b",
+          "identical_to_source": false,
+          "transformed_file": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "The unavailable vehicle remains in the candidate table for schema compatibility but has zero usable capacity.",
+    "This is a model-level unavailability proxy, not a physical fleet status record.",
+    "Do not interpret candidate vehicle count as usable fleet count.",
+    "Phase 14G source input files are not modified."
+  ]
+}

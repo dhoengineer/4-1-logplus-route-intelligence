@@ -1,0 +1,7 @@
+﻿WARNING: teks status validator masih mengandung BLOCKED, tetapi optimizer_ready=true dan unresolved rows=0. Periksa dan sinkronkan label status validator.
+Dataset readiness: PASS
+Availability unresolved: 0
+Fixed cost unresolved: 0
+
+PHASE 14G.2 FAILED
+Reason: Time window STOP STOP-602 tidak feasible: latest service start lebih awal daripada earliest start.

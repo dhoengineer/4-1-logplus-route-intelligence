@@ -1,0 +1,161 @@
+{
+  "phase": "14H.2",
+  "experiment": "travel_time_stress",
+  "status": "GENERATOR_PASS",
+  "generated_at": "2026-12-27T22:27:32.026168+07:00",
+  "report_label": "SIMULATION ONLY",
+  "source_input_dir": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14g_inputs",
+  "scenario_output_dir": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h_inputs\\travel_time_stress",
+  "source_files_sha256_before": {
+    "delivery_stops.csv": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+    "locations.csv": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+    "observed_route_legs.csv": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+    "phase14g_build_report.md": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+    "phase14g_cost_sensitivity.csv": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+    "phase14g_metadata.json": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+    "phase14g_validation_report.json": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+    "sessions.csv": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+    "time_windows.csv": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+    "travel_matrix_by_vehicle_type.csv": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+    "travel_matrix_estimated.csv": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+    "vehicle_master.csv": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+    "vehicle_shift_availability_template.csv": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97"
+  },
+  "source_files_sha256_after": {
+    "delivery_stops.csv": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+    "locations.csv": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+    "observed_route_legs.csv": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+    "phase14g_build_report.md": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+    "phase14g_cost_sensitivity.csv": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+    "phase14g_metadata.json": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+    "phase14g_validation_report.json": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+    "sessions.csv": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+    "time_windows.csv": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+    "travel_matrix_by_vehicle_type.csv": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+    "travel_matrix_estimated.csv": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+    "vehicle_master.csv": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+    "vehicle_shift_availability_template.csv": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97"
+  },
+  "source_unchanged": true,
+  "transformed_columns": [
+    "duration_min"
+  ],
+  "transformed_files": [
+    "travel_matrix_estimated.csv",
+    "travel_matrix_by_vehicle_type.csv"
+  ],
+  "rounding_method": "ROUND_CEILING_TO_WHOLE_MINUTE",
+  "scenarios": {
+    "plus_10pct": {
+      "multiplier": "1.10",
+      "input_path": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h_inputs\\travel_time_stress\\plus_10pct",
+      "file_count": 13,
+      "matrix_summaries": [
+        {
+          "scenario_id": "plus_10pct",
+          "source_file": "travel_matrix_estimated.csv",
+          "rows": 182,
+          "multiplier": "1.10",
+          "original_duration_sum_min": "6158",
+          "transformed_duration_sum_min": 6851,
+          "original_duration_mean_min": "33.83516483516483516483516484",
+          "transformed_duration_mean_min": "37.64285714285714285714285714",
+          "source_sha256": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+          "output_sha256": "47a1f60f573e70d0af85492f09a874f27d55ddd1c87873e92f343cde239ae55a",
+          "report_label": "SIMULATION ONLY"
+        },
+        {
+          "scenario_id": "plus_10pct",
+          "source_file": "travel_matrix_by_vehicle_type.csv",
+          "rows": 728,
+          "multiplier": "1.10",
+          "original_duration_sum_min": "23689",
+          "transformed_duration_sum_min": 26402,
+          "original_duration_mean_min": "32.53983516483516483516483516",
+          "transformed_duration_mean_min": "36.26648351648351648351648352",
+          "source_sha256": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+          "output_sha256": "7bd2d891a69bd776f2fcd81af8aaf59447712adce48294ecec5ad67c1e209fdc",
+          "report_label": "SIMULATION ONLY"
+        }
+      ],
+      "status": "TRANSFORM_PASS",
+      "report_label": "SIMULATION ONLY"
+    },
+    "plus_20pct": {
+      "multiplier": "1.20",
+      "input_path": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h_inputs\\travel_time_stress\\plus_20pct",
+      "file_count": 13,
+      "matrix_summaries": [
+        {
+          "scenario_id": "plus_20pct",
+          "source_file": "travel_matrix_estimated.csv",
+          "rows": 182,
+          "multiplier": "1.20",
+          "original_duration_sum_min": "6158",
+          "transformed_duration_sum_min": 7464,
+          "original_duration_mean_min": "33.83516483516483516483516484",
+          "transformed_duration_mean_min": "41.01098901098901098901098901",
+          "source_sha256": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+          "output_sha256": "31fea438eb1c2ced853f7d88592b2932e328dcad4347fcefeb6304a91d526cd8",
+          "report_label": "SIMULATION ONLY"
+        },
+        {
+          "scenario_id": "plus_20pct",
+          "source_file": "travel_matrix_by_vehicle_type.csv",
+          "rows": 728,
+          "multiplier": "1.20",
+          "original_duration_sum_min": "23689",
+          "transformed_duration_sum_min": 28721,
+          "original_duration_mean_min": "32.53983516483516483516483516",
+          "transformed_duration_mean_min": "39.45192307692307692307692308",
+          "source_sha256": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+          "output_sha256": "1e4c62e435c3820ca7b2ddb5aeb1da78c8fbd88a1db4e3605b2a0c64c45cc1bc",
+          "report_label": "SIMULATION ONLY"
+        }
+      ],
+      "status": "TRANSFORM_PASS",
+      "report_label": "SIMULATION ONLY"
+    },
+    "plus_30pct": {
+      "multiplier": "1.30",
+      "input_path": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h_inputs\\travel_time_stress\\plus_30pct",
+      "file_count": 13,
+      "matrix_summaries": [
+        {
+          "scenario_id": "plus_30pct",
+          "source_file": "travel_matrix_estimated.csv",
+          "rows": 182,
+          "multiplier": "1.30",
+          "original_duration_sum_min": "6158",
+          "transformed_duration_sum_min": 8090,
+          "original_duration_mean_min": "33.83516483516483516483516484",
+          "transformed_duration_mean_min": "44.45054945054945054945054945",
+          "source_sha256": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+          "output_sha256": "aa4e0872e45358d298f647cf6fabf6645a43c873c6d10797be490f2cdae5d718",
+          "report_label": "SIMULATION ONLY"
+        },
+        {
+          "scenario_id": "plus_30pct",
+          "source_file": "travel_matrix_by_vehicle_type.csv",
+          "rows": 728,
+          "multiplier": "1.30",
+          "original_duration_sum_min": "23689",
+          "transformed_duration_sum_min": 31120,
+          "original_duration_mean_min": "32.53983516483516483516483516",
+          "transformed_duration_mean_min": "42.74725274725274725274725275",
+          "source_sha256": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+          "output_sha256": "576183f6ccccd5149c8fd07cde545ff31034ad130fe145634832eb94433eeb5f",
+          "report_label": "SIMULATION ONLY"
+        }
+      ],
+      "status": "TRANSFORM_PASS",
+      "report_label": "SIMULATION ONLY"
+    }
+  },
+  "limitations": [
+    "SIMULATION ONLY; based on Phase 14G estimated synthetic OD matrices.",
+    "Travel-time multipliers are controlled stress assumptions, not observed traffic data.",
+    "Distances, service durations, deadlines, capacities, costs, and shifts are unchanged.",
+    "No live traffic feed or verified road-routing source is used."
+  ]
+}

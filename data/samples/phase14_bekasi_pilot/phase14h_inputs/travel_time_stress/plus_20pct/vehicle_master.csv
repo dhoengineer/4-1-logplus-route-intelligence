@@ -1,0 +1,5 @@
+vehicle_id,vehicle_type,capacity_kg,capacity_m3,base_location_id,cost_per_km_idr,fixed_cost_idr,fixed_cost_status,available_from,available_until,availability_status,report_label,data_source
+VEH001,Blind Van,800.0,4.5,LOC001,3200.0,,not_provided_requires_input,,,not_provided_requires_input,SIMULATION ONLY,bekasi_pilot_simulation
+VEH002,Pick Up Box (L300),1000.0,5.5,LOC001,3800.0,,not_provided_requires_input,,,not_provided_requires_input,SIMULATION ONLY,bekasi_pilot_simulation
+VEH003,Light Truck Box (CDE 4 Roda),1500.0,8.0,LOC001,4800.0,,not_provided_requires_input,,,not_provided_requires_input,SIMULATION ONLY,bekasi_pilot_simulation
+VEH004,Medium Truck Box (CDD 6 Roda),3500.0,14.0,LOC001,6500.0,,not_provided_requires_input,,,not_provided_requires_input,SIMULATION ONLY,bekasi_pilot_simulation

@@ -1,0 +1,15 @@
+location_id,location_name,latitude,longitude,timezone,data_source,report_label
+LOC001,Kantor Operasional & Gudang LogPlus Bekasi (Pekayon),-6.256,106.9905,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC002,Summarecon Mall Bekasi,-6.2261,107.001,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC003,Metropolitan Mall Bekasi,-6.2475,106.9922,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC004,Grand Metropolitan Bekasi,-6.2498,106.9866,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC005,Grand Galaxy Park,-6.2736,106.9737,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC006,Pakuwon Mall Bekasi,-6.2547,106.9912,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC007,Mega Bekasi Hypermall,-6.2494,106.9918,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC008,Bekasi Cyber Park (BCP),-6.2479,106.9908,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC009,Lagoon Avenue Mall Bekasi,-6.2568,106.9776,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC010,Revo Mall Bekasi,-6.2528,106.99,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC011,Plaza Pondok Gede,-6.2836,106.9125,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC012,Transpark Mall Juanda Bekasi,-6.2483,107.0155,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC013,Living World Grand Wisata,-6.2804,107.0434,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY
+LOC014,Blu Plaza Bekasi Timur,-6.2516,107.0195,Asia/Jakarta,bekasi_pilot_simulation,SIMULATION ONLY

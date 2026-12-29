@@ -1,0 +1,2 @@
+﻿session_id,shift_id,shift_label,vehicle_id,vehicle_type,stops_served,route_start_datetime,route_finish_datetime,total_distance_km,distance_cost_idr,fixed_cost_idr,estimated_total_cost_idr,total_wait_min,report_label
+SHD-BKS-002,SHD-BKS-002-PAGI,Shift Pagi,VEH002,Pick Up Box (L300),4,2026-12-16T07:27:00+07:00,2026-12-16T09:34:00+07:00,6.717,25525,90000,115525,0,SIMULATION ONLY

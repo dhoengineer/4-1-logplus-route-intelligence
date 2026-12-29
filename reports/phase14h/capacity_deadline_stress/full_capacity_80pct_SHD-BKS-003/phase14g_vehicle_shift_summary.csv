@@ -1,0 +1,3 @@
+﻿session_id,shift_id,shift_label,vehicle_id,vehicle_type,stops_served,route_start_datetime,route_finish_datetime,total_distance_km,distance_cost_idr,fixed_cost_idr,estimated_total_cost_idr,total_wait_min,report_label
+SHD-BKS-003,SHD-BKS-003-PAGI,Shift Pagi,VEH001,Blind Van,2,2026-12-17T12:38:00+07:00,2026-12-17T15:53:00+07:00,26.333,84266,75000,159266,0,SIMULATION ONLY
+SHD-BKS-003,SHD-BKS-003-PAGI,Shift Pagi,VEH002,Pick Up Box (L300),2,2026-12-17T12:45:00+07:00,2026-12-17T14:22:00+07:00,10.289,39099,90000,129099,0,SIMULATION ONLY

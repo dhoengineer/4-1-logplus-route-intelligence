@@ -1,0 +1,26 @@
+session_id,batch_id,delivery_date,stop_id,location_id,location_name,weight_kg,volume_m3,service_duration_min,priority,deadline_type_source,deadline_type_normalized,report_label,data_source
+SHD-BKS-001,BAT-BKS-001,2026-12-15,STOP-101,LOC002,Summarecon Mall Bekasi,230.0,1.55,35,,morning_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-001,BAT-BKS-001,2026-12-15,STOP-102,LOC003,Metropolitan Mall Bekasi,150.0,1.05,25,,morning_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-001,BAT-BKS-001,2026-12-15,STOP-103,LOC004,Grand Metropolitan Bekasi,75.0,0.45,20,,date_only,date_only,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-001,BAT-BKS-001,2026-12-15,STOP-104,LOC005,Grand Galaxy Park,185.0,1.25,30,,date_only,date_only,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-001,BAT-BKS-001,2026-12-15,STOP-105,LOC006,Pakuwon Mall Bekasi,280.0,2.1,45,,night_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-002,BAT-BKS-002,2026-12-16,STOP-201,LOC008,Bekasi Cyber Park (BCP),110.0,0.65,20,,morning_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-002,BAT-BKS-002,2026-12-16,STOP-202,LOC007,Mega Bekasi Hypermall,135.0,0.8,25,,date_only,date_only,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-002,BAT-BKS-002,2026-12-16,STOP-203,LOC010,Revo Mall Bekasi,160.0,1.3,25,,date_only,date_only,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-002,BAT-BKS-002,2026-12-16,STOP-204,LOC009,Lagoon Avenue Mall Bekasi,190.0,0.95,20,,morning_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-003,BAT-BKS-003,2026-12-17,STOP-301,LOC012,Transpark Mall Juanda Bekasi,215.0,1.35,30,,afternoon_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-003,BAT-BKS-003,2026-12-17,STOP-302,LOC014,Blu Plaza Bekasi Timur,65.0,0.4,15,,date_only,date_only,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-003,BAT-BKS-003,2026-12-17,STOP-303,LOC011,Plaza Pondok Gede,260.0,1.9,35,,afternoon_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-003,BAT-BKS-003,2026-12-17,STOP-304,LOC005,Grand Galaxy Park,195.0,1.1,25,,date_only,date_only,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-004,BAT-BKS-004,2026-12-18,STOP-401,LOC002,Summarecon Mall Bekasi,680.0,4.2,45,,night_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-004,BAT-BKS-004,2026-12-18,STOP-402,LOC004,Grand Metropolitan Bekasi,520.0,3.1,40,,night_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-004,BAT-BKS-004,2026-12-18,STOP-403,LOC006,Pakuwon Mall Bekasi,740.0,4.5,50,,night_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-005,BAT-BKS-005,2026-12-19,STOP-501,LOC013,Living World Grand Wisata,340.0,1.85,35,,morning_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-005,BAT-BKS-005,2026-12-19,STOP-502,LOC012,Transpark Mall Juanda Bekasi,210.0,1.45,30,,morning_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-005,BAT-BKS-005,2026-12-19,STOP-503,LOC003,Metropolitan Mall Bekasi,140.0,1.15,25,,date_only,date_only,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-005,BAT-BKS-005,2026-12-19,STOP-504,LOC007,Mega Bekasi Hypermall,165.0,1.2,20,,date_only,date_only,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-005,BAT-BKS-005,2026-12-19,STOP-505,LOC002,Summarecon Mall Bekasi,295.0,1.95,45,,night_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-006,BAT-BKS-006,2026-12-21,STOP-601,LOC004,Grand Metropolitan Bekasi,80.0,0.55,20,,morning_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-006,BAT-BKS-006,2026-12-21,STOP-602,LOC008,Bekasi Cyber Park (BCP),145.0,0.85,25,,morning_hard_window,time_window,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-006,BAT-BKS-006,2026-12-21,STOP-603,LOC014,Blu Plaza Bekasi Timur,225.0,1.3,25,,date_only,date_only,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-006,BAT-BKS-006,2026-12-21,STOP-604,LOC013,Living World Grand Wisata,175.0,1.25,30,,date_only,date_only,SIMULATION ONLY,bekasi_pilot_simulation

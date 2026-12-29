@@ -1,0 +1,217 @@
+{
+  "phase": "14H.4",
+  "experiment": "capacity_and_deadline_stress",
+  "status": "GENERATOR_PASS",
+  "generated_at": "2026-12-28T10:18:31.118031+07:00",
+  "report_label": "SIMULATION ONLY",
+  "source_input_dir": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14g_inputs",
+  "scenario_output_dir": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h_inputs\\capacity_deadline_stress",
+  "source_unchanged": true,
+  "source_files_sha256_before": {
+    "delivery_stops.csv": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+    "locations.csv": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+    "observed_route_legs.csv": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+    "phase14g_build_report.md": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+    "phase14g_cost_sensitivity.csv": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+    "phase14g_metadata.json": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+    "phase14g_validation_report.json": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+    "sessions.csv": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+    "time_windows.csv": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+    "travel_matrix_by_vehicle_type.csv": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+    "travel_matrix_estimated.csv": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+    "vehicle_master.csv": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+    "vehicle_shift_availability_template.csv": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97"
+  },
+  "source_files_sha256_after": {
+    "delivery_stops.csv": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+    "locations.csv": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+    "observed_route_legs.csv": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+    "phase14g_build_report.md": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+    "phase14g_cost_sensitivity.csv": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+    "phase14g_metadata.json": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+    "phase14g_validation_report.json": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+    "sessions.csv": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+    "time_windows.csv": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+    "travel_matrix_by_vehicle_type.csv": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+    "travel_matrix_estimated.csv": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+    "vehicle_master.csv": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+    "vehicle_shift_availability_template.csv": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97"
+  },
+  "source_profile": {
+    "stops": 25,
+    "time_window_rows": 25,
+    "deadline_type_counts": {
+      "time_window": 15,
+      "date_only": 10
+    },
+    "availability_rows": 48,
+    "sessions": [
+      "SHD-BKS-001",
+      "SHD-BKS-002",
+      "SHD-BKS-003",
+      "SHD-BKS-004",
+      "SHD-BKS-005",
+      "SHD-BKS-006"
+    ],
+    "vehicle_ids": [
+      "VEH001",
+      "VEH002",
+      "VEH003",
+      "VEH004"
+    ],
+    "source_capacity_by_vehicle": {
+      "VEH001": {
+        "capacity_kg": "800.0",
+        "capacity_m3": "4.5"
+      },
+      "VEH002": {
+        "capacity_kg": "1000.0",
+        "capacity_m3": "5.5"
+      },
+      "VEH003": {
+        "capacity_kg": "1500.0",
+        "capacity_m3": "8.0"
+      },
+      "VEH004": {
+        "capacity_kg": "3500.0",
+        "capacity_m3": "14.0"
+      }
+    }
+  },
+  "scenario_design": {
+    "capacity": "Multiply both capacity_kg and capacity_m3 in all 48 per-shift availability rows; keep costs, time windows, and all other files unchanged.",
+    "deadline": "For deadline_type=time_window only, advance latest_service_finish_datetime by 15/30 minutes and advance latest_arrival_before_service_datetime by the same amount. Keep earliest start and service duration unchanged. date_only rows are unchanged.",
+    "deadline_infeasibility_policy": "Mathematically infeasible tightened windows are retained and explicitly flagged; generator still passes so optimizer can be tested against them.",
+    "vehicle_master_policy": "vehicle_master.csv remains byte-identical. Capacity stress is applied to per-shift capacity records in vehicle_shift_availability_template.csv."
+  },
+  "scenarios": {
+    "capacity_90pct": {
+      "scenario_id": "capacity_90pct",
+      "target_file": "vehicle_shift_availability_template.csv",
+      "rows": 48,
+      "rows_transformed": 48,
+      "capacity_factor": "0.90",
+      "capacity_kg_sum_original": "81600.0",
+      "capacity_kg_sum_transformed": "73440.000",
+      "capacity_m3_sum_original": "384.0",
+      "capacity_m3_sum_transformed": "345.600",
+      "source_sha256": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97",
+      "output_sha256": "16df38771d30a4834de9e1ee7d1f3da1dd99321075d426a7a62409dceabfd8a1",
+      "report_label": "SIMULATION ONLY",
+      "kind": "capacity",
+      "modified_columns": [
+        "capacity_kg",
+        "capacity_m3"
+      ],
+      "input_path": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h_inputs\\capacity_deadline_stress\\capacity_90pct",
+      "file_count": 13,
+      "target_file_only_modified": true,
+      "status": "TRANSFORM_PASS"
+    },
+    "capacity_80pct": {
+      "scenario_id": "capacity_80pct",
+      "target_file": "vehicle_shift_availability_template.csv",
+      "rows": 48,
+      "rows_transformed": 48,
+      "capacity_factor": "0.80",
+      "capacity_kg_sum_original": "81600.0",
+      "capacity_kg_sum_transformed": "65280.000",
+      "capacity_m3_sum_original": "384.0",
+      "capacity_m3_sum_transformed": "307.200",
+      "source_sha256": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97",
+      "output_sha256": "e4cb3be38c73201f19f12d172640e94c0aa3320e7cbacbb160121ec395a03472",
+      "report_label": "SIMULATION ONLY",
+      "kind": "capacity",
+      "modified_columns": [
+        "capacity_kg",
+        "capacity_m3"
+      ],
+      "input_path": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h_inputs\\capacity_deadline_stress\\capacity_80pct",
+      "file_count": 13,
+      "target_file_only_modified": true,
+      "status": "TRANSFORM_PASS"
+    },
+    "deadline_minus_15min": {
+      "scenario_id": "deadline_minus_15min",
+      "target_file": "time_windows.csv",
+      "rows": 25,
+      "time_window_rows_transformed": 15,
+      "date_only_rows_unchanged": 10,
+      "deadline_advanced_min": 15,
+      "mathematically_infeasible_time_windows": 1,
+      "infeasible_stop_ids": [
+        "STOP-602"
+      ],
+      "source_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+      "output_sha256": "83e58055aad12c375c60ffaf1f006d53e716a5b454326e9780c92f7cad89ebeb",
+      "report_label": "SIMULATION ONLY",
+      "kind": "deadline",
+      "modified_columns": [
+        "latest_service_finish_datetime",
+        "latest_arrival_before_service_datetime"
+      ],
+      "input_path": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h_inputs\\capacity_deadline_stress\\deadline_minus_15min",
+      "file_count": 13,
+      "target_file_only_modified": true,
+      "status": "TRANSFORM_PASS"
+    },
+    "deadline_minus_30min": {
+      "scenario_id": "deadline_minus_30min",
+      "target_file": "time_windows.csv",
+      "rows": 25,
+      "time_window_rows_transformed": 15,
+      "date_only_rows_unchanged": 10,
+      "deadline_advanced_min": 30,
+      "mathematically_infeasible_time_windows": 1,
+      "infeasible_stop_ids": [
+        "STOP-602"
+      ],
+      "source_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+      "output_sha256": "b23248df1ce7a83d24281b42bc114fdcd5266d36e562a7c5b423ed7474912354",
+      "report_label": "SIMULATION ONLY",
+      "kind": "deadline",
+      "modified_columns": [
+        "latest_service_finish_datetime",
+        "latest_arrival_before_service_datetime"
+      ],
+      "input_path": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h_inputs\\capacity_deadline_stress\\deadline_minus_30min",
+      "file_count": 13,
+      "target_file_only_modified": true,
+      "status": "TRANSFORM_PASS"
+    }
+  },
+  "audit_files": [
+    {
+      "scenario_id": "capacity_90pct",
+      "audit_file": "capacity_90pct_transform_audit.csv",
+      "audit_rows": 48,
+      "report_label": "SIMULATION ONLY"
+    },
+    {
+      "scenario_id": "capacity_80pct",
+      "audit_file": "capacity_80pct_transform_audit.csv",
+      "audit_rows": 48,
+      "report_label": "SIMULATION ONLY"
+    },
+    {
+      "scenario_id": "deadline_minus_15min",
+      "audit_file": "deadline_minus_15min_transform_audit.csv",
+      "audit_rows": 25,
+      "report_label": "SIMULATION ONLY"
+    },
+    {
+      "scenario_id": "deadline_minus_30min",
+      "audit_file": "deadline_minus_30min_transform_audit.csv",
+      "audit_rows": 25,
+      "report_label": "SIMULATION ONLY"
+    }
+  ],
+  "limitations": [
+    "SIMULATION ONLY; no real fleet capacity or customer deadline claims.",
+    "Capacity multipliers are controlled assumptions applied to both weight and volume capacity.",
+    "Deadline stress shortens only the latest service finish, not the earliest opening time.",
+    "date_only windows are never narrowed because source data provide no narrower hour limits.",
+    "Some deadline stress rows may become mathematically infeasible by design.",
+    "vehicle_master.csv and all non-target files are preserved byte-for-byte."
+  ]
+}

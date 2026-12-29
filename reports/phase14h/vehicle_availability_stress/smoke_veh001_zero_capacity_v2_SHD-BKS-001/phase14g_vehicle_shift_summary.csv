@@ -1,0 +1,3 @@
+﻿session_id,shift_id,shift_label,vehicle_id,vehicle_type,stops_served,route_start_datetime,route_finish_datetime,total_distance_km,distance_cost_idr,fixed_cost_idr,estimated_total_cost_idr,total_wait_min,report_label
+SHD-BKS-001,SHD-BKS-001-PAGI,Shift Pagi,VEH002,Pick Up Box (L300),3,2026-12-15T07:52:00+07:00,2026-12-15T10:08:00+07:00,11.167,42435,90000,132435,0,SIMULATION ONLY
+SHD-BKS-001,SHD-BKS-001-MALAM,Shift Malam,VEH002,Pick Up Box (L300),2,2026-12-15T19:28:00+07:00,2026-12-15T21:26:00+07:00,8.531,32418,90000,122418,0,SIMULATION ONLY

@@ -1,0 +1,7 @@
+session_id,batch_id,delivery_date,day_of_week,depot_location_id,planned_departure_batch,report_label,data_source
+SHD-BKS-001,BAT-BKS-001,2026-12-15,Selasa,LOC001,06:30,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-002,BAT-BKS-002,2026-12-16,Rabu,LOC001,07:15,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-003,BAT-BKS-003,2026-12-17,Kamis,LOC001,13:00,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-004,BAT-BKS-004,2026-12-18,Jumat,LOC001,18:30,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-005,BAT-BKS-005,2026-12-19,Sabtu,LOC001,06:45,SIMULATION ONLY,bekasi_pilot_simulation
+SHD-BKS-006,BAT-BKS-006,2026-12-21,Senin,LOC001,08:00,SIMULATION ONLY,bekasi_pilot_simulation

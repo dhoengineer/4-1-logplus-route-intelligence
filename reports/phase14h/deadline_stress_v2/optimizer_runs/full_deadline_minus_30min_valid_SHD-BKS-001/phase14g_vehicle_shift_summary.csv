@@ -1,0 +1,3 @@
+﻿session_id,shift_id,shift_label,vehicle_id,vehicle_type,stops_served,route_start_datetime,route_finish_datetime,total_distance_km,distance_cost_idr,fixed_cost_idr,estimated_total_cost_idr,total_wait_min,report_label
+SHD-BKS-001,SHD-BKS-001-PAGI,Shift Pagi,VEH001,Blind Van,2,2026-12-15T06:38:00+07:00,2026-12-15T08:34:00+07:00,10.778,34490,75000,109490,0,SIMULATION ONLY
+SHD-BKS-001,SHD-BKS-001-MALAM,Shift Malam,VEH001,Blind Van,3,2026-12-15T19:28:00+07:00,2026-12-15T21:53:00+07:00,9.494,30381,75000,105381,0,SIMULATION ONLY

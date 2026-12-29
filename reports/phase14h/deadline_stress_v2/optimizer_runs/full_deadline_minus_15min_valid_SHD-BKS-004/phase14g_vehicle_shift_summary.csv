@@ -1,0 +1,3 @@
+﻿session_id,shift_id,shift_label,vehicle_id,vehicle_type,stops_served,route_start_datetime,route_finish_datetime,total_distance_km,distance_cost_idr,fixed_cost_idr,estimated_total_cost_idr,total_wait_min,report_label
+SHD-BKS-004,SHD-BKS-004-MALAM,Shift Malam,VEH001,Blind Van,1,2026-12-18T18:32:00+07:00,2026-12-18T20:05:00+07:00,10.9,34880,75000,109880,0,SIMULATION ONLY
+SHD-BKS-004,SHD-BKS-004-MALAM,Shift Malam,VEH003,Light Truck Box (CDE 4 Roda),2,2026-12-18T20:58:00+07:00,2026-12-18T22:43:00+07:00,2.641,12677,125000,137677,0,SIMULATION ONLY

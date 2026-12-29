@@ -1,0 +1,28 @@
+{
+  "phase": "14G.2",
+  "report_label": "SIMULATION ONLY",
+  "input_dir": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h_inputs\\travel_time_stress\\plus_30pct",
+  "output_dir": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\reports\\phase14h\\travel_time_stress\\plus_30pct",
+  "cost_scenario": "medium_100pct",
+  "time_limit_seconds": 20,
+  "waiting_cost_per_min": 150,
+  "waiting_cost_idr": 0,
+  "objective_cost_idr_equivalent": 1240243,
+  "sessions_requested": [
+    "SHD-BKS-001",
+    "SHD-BKS-002",
+    "SHD-BKS-003",
+    "SHD-BKS-004",
+    "SHD-BKS-005",
+    "SHD-BKS-006"
+  ],
+  "sessions_feasible": 6,
+  "sessions_total": 6,
+  "stops_total": 25,
+  "stops_served": 25,
+  "optimizer": "Google OR-Tools RoutingModel",
+  "objective": "vehicle-shift fixed cost + distance cost + waiting_cost_per_min * wait_min",
+  "return_to_depot": true,
+  "travel_time_source": "estimated synthetic OD matrix",
+  "automatic_dispatch_enabled": false
+}

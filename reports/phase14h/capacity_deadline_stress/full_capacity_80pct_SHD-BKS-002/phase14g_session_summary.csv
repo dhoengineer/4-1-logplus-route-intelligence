@@ -1,0 +1,2 @@
+﻿session_id,status,feasible,stops_total,stops_served,vehicles_used,vehicle_shifts_used,vehicle_ids_used,total_distance_km,distance_cost_idr,fixed_cost_idr,estimated_total_cost_idr,total_wait_min,waiting_cost_per_min,waiting_cost_idr,objective_cost_idr_equivalent,latest_vehicle_finish_time,report_label
+SHD-BKS-002,FEASIBLE,True,4,4,1,1,VEH002,6.717,25525,90000,115525,0,150,0,115525,2026-12-16T09:34:00+07:00,SIMULATION ONLY

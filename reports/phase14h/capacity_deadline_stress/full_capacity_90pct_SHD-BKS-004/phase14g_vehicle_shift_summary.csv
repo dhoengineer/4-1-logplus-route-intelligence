@@ -1,0 +1,2 @@
+﻿session_id,shift_id,shift_label,vehicle_id,vehicle_type,stops_served,route_start_datetime,route_finish_datetime,total_distance_km,distance_cost_idr,fixed_cost_idr,estimated_total_cost_idr,total_wait_min,report_label
+SHD-BKS-004,SHD-BKS-004-MALAM,Shift Malam,VEH004,Medium Truck Box (CDD 6 Roda),3,2026-12-18T19:12:00+07:00,2026-12-18T22:45:00+07:00,13.042,84774,175000,259774,0,SIMULATION ONLY

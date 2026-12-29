@@ -1,0 +1,113 @@
+{
+  "phase": "14H.4 deadline stress testing revision v2",
+  "status": "GENERATOR_PASS",
+  "report_label": "SIMULATION ONLY",
+  "source_input_dir": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14g_inputs",
+  "output_dir": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h4_deadline_stress_v2",
+  "report_dir": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\reports\\phase14h\\deadline_stress_v2\\generator",
+  "source_unchanged": true,
+  "protected_paths_unchanged": true,
+  "source_file_count": 13,
+  "stop_count": 25,
+  "deadline_type_counts": {
+    "time_window": 15,
+    "date_only": 10
+  },
+  "valid_rule": "actual_reduction_min = min(requested_reduction_min, available_slack_before_min)",
+  "valid_scenarios_have_zero_infeasible_windows": true,
+  "invalid_test": {
+    "target_session_id": "SHD-BKS-006",
+    "target_stop_id": "STOP-602",
+    "requested_reduction_min": 15,
+    "purpose": "Expected validator rejection; intentionally not feasible."
+  },
+  "scenarios": {
+    "deadline_minus_15min_valid": {
+      "scenario_id": "deadline_minus_15min_valid",
+      "kind": "valid_slack_capped_deadline_stress",
+      "requested_reduction_min": 15,
+      "time_window_rows": 15,
+      "time_window_rows_changed": 15,
+      "date_only_rows_unchanged": 10,
+      "stops_capped_by_slack": 1,
+      "mathematically_infeasible_time_windows": 0,
+      "status": "TRANSFORM_PASS",
+      "input_path": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h4_deadline_stress_v2\\deadline_minus_15min_valid",
+      "target_file": "time_windows.csv",
+      "modified_columns": [
+        "latest_service_finish_datetime",
+        "latest_arrival_before_service_datetime"
+      ],
+      "file_count": 13,
+      "source_time_windows_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+      "output_time_windows_sha256": "4d2efb62ebf1ac8ae6e13c756bd0f3a99085355081180908e6f9bf694839a175",
+      "target_file_only_modified": true,
+      "report_label": "SIMULATION ONLY"
+    },
+    "deadline_minus_30min_valid": {
+      "scenario_id": "deadline_minus_30min_valid",
+      "kind": "valid_slack_capped_deadline_stress",
+      "requested_reduction_min": 30,
+      "time_window_rows": 15,
+      "time_window_rows_changed": 15,
+      "date_only_rows_unchanged": 10,
+      "stops_capped_by_slack": 1,
+      "mathematically_infeasible_time_windows": 0,
+      "status": "TRANSFORM_PASS",
+      "input_path": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h4_deadline_stress_v2\\deadline_minus_30min_valid",
+      "target_file": "time_windows.csv",
+      "modified_columns": [
+        "latest_service_finish_datetime",
+        "latest_arrival_before_service_datetime"
+      ],
+      "file_count": 13,
+      "source_time_windows_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+      "output_time_windows_sha256": "8bfee182939464306be6c77e48a9e6d37bb94de70d68587a28d48048c2c7c4f9",
+      "target_file_only_modified": true,
+      "report_label": "SIMULATION ONLY"
+    },
+    "deadline_invalid_STOP602": {
+      "scenario_id": "deadline_invalid_STOP602",
+      "kind": "intentional_invalid_deadline_validation_test",
+      "target_session_id": "SHD-BKS-006",
+      "target_stop_id": "STOP-602",
+      "requested_reduction_min": 15,
+      "actual_reduction_min": 15,
+      "available_slack_before_min": 5,
+      "slack_after_min": -10,
+      "time_window_rows": 15,
+      "date_only_rows_unchanged": 10,
+      "mathematically_infeasible_time_windows": 1,
+      "infeasible_stop_ids": [
+        "STOP-602"
+      ],
+      "status": "EXPECTED_INVALID_INPUT",
+      "input_path": "C:\\AI ENGINEER ROADMAP\\AI ENGINEER CLASS\\4-1-logplus-route-intelligence\\data\\samples\\phase14_bekasi_pilot\\phase14h4_deadline_stress_v2\\deadline_invalid_STOP602",
+      "target_file": "time_windows.csv",
+      "modified_columns": [
+        "latest_service_finish_datetime",
+        "latest_arrival_before_service_datetime"
+      ],
+      "file_count": 13,
+      "source_time_windows_sha256": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+      "output_time_windows_sha256": "bba774099a823f78563cb225ca6591663b3acb99f89eac5594e03b7bdf0c477d",
+      "target_file_only_modified": true,
+      "report_label": "SIMULATION ONLY"
+    }
+  },
+  "source_sha256": {
+    "delivery_stops.csv": "da21f2667f9f6bce6da5b50b2428a6718c6c92598be378e643370f44548d004c",
+    "locations.csv": "2e2f4eb356f8622acfa9207d277318a3dde1a7c6b332c5b1cd4a5bb06657f7c5",
+    "observed_route_legs.csv": "38157ae2f4a3dc51dc426a31e069c9785795839f29aeb88e6e1d758a697c2099",
+    "phase14g_build_report.md": "7bb77e98d95a5d4e8b8428a891c382000f40311f33469fcebbf88a79d82a19f6",
+    "phase14g_cost_sensitivity.csv": "71bb6f0b0ac8dfee7e266568ddfc48581f2694ab2ef977e0799f22128585412c",
+    "phase14g_metadata.json": "a7b153c340a808e263c274e2b735b1f0b7c9cef5c7119cdf18875cfd818196fc",
+    "phase14g_validation_report.json": "497726e5aba27c0baee245ca038e3f7c5931128039e29003b830a730cef966cb",
+    "sessions.csv": "b7609aff708779a8ffd647298e78dbadd07daeeaa310fbaa0f935645cec5b225",
+    "time_windows.csv": "9756af57c5325e01a7d8bdaaad741f9acffe5fba8255a2120682dcdd90fdaac8",
+    "travel_matrix_by_vehicle_type.csv": "9353847d26bf2be36a6172e8e5deddbecf887b3f243cfd02820548d77c2eda52",
+    "travel_matrix_estimated.csv": "5b801baf53c1fdbf4ac59f987a664605816eedbd0c191e2aeeef18a061fa54d6",
+    "vehicle_master.csv": "1b4ff948f80d1b714aa032a13b8dd5271e1f3365d268c3f4c445684d0b716725",
+    "vehicle_shift_availability_template.csv": "490a42e662f982cf5e416b72a37fa181f77200dff14e0e7d25338a8bba37cc97"
+  }
+}

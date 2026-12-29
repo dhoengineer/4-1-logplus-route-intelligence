@@ -1,0 +1,24 @@
+﻿WARNING: teks status validator masih mengandung BLOCKED, tetapi optimizer_ready=true dan unresolved rows=0. Periksa dan sinkronkan label status validator.
+Dataset readiness: PASS
+Availability unresolved: 0
+Fixed cost unresolved: 0
+
+============================================================
+PHASE 14G.2 ù MULTI-SHIFT VRPTW
+SIMULATION ONLY
+============================================================
+Overall status: PASS
+Cost scenario: medium_100pct
+Output folder: C:\AI ENGINEER ROADMAP\AI ENGINEER CLASS\4-1-logplus-route-intelligence\reports\phase14h\capacity_deadline_stress\full_capacity_90pct_SHD-BKS-006
+Report: C:\AI ENGINEER ROADMAP\AI ENGINEER CLASS\4-1-logplus-route-intelligence\reports\phase14h\capacity_deadline_stress\full_capacity_90pct_SHD-BKS-006\phase14g_optimization_report.md
+
+SESSION SUMMARY
+ session_id   status  stops_served  vehicles_used  vehicle_shifts_used  total_distance_km  estimated_total_cost_idr  total_wait_min  waiting_cost_idr  objective_cost_idr_equivalent
+SHD-BKS-006 FEASIBLE             4              1                    1               23.0                    148600               0                 0                         148600
+
+Output files:
+- phase14g_route_plan.csv
+- phase14g_vehicle_shift_summary.csv
+- phase14g_session_summary.csv
+- phase14g_run_metadata.json
+- phase14g_optimization_report.md

@@ -1,0 +1,729 @@
+scenario_id,source_file,row_number_data,vehicle_type,from_location_id,to_location_id,duration_original_min,multiplier,duration_expected_unrounded_min,duration_transformed_min,rounding_method,report_label
+plus_10pct,travel_matrix_by_vehicle_type.csv,1,Blind Van,LOC001,LOC002,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,2,Light Truck Box (CDE 4 Roda),LOC001,LOC002,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,3,Medium Truck Box (CDD 6 Roda),LOC001,LOC002,32,1.10,35.20,36,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,4,Pick Up Box (L300),LOC001,LOC002,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,5,Blind Van,LOC001,LOC003,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,6,Light Truck Box (CDE 4 Roda),LOC001,LOC003,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,7,Medium Truck Box (CDD 6 Roda),LOC001,LOC003,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,8,Pick Up Box (L300),LOC001,LOC003,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,9,Blind Van,LOC001,LOC004,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,10,Light Truck Box (CDE 4 Roda),LOC001,LOC004,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,11,Medium Truck Box (CDD 6 Roda),LOC001,LOC004,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,12,Pick Up Box (L300),LOC001,LOC004,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,13,Blind Van,LOC001,LOC005,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,14,Light Truck Box (CDE 4 Roda),LOC001,LOC005,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,15,Medium Truck Box (CDD 6 Roda),LOC001,LOC005,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,16,Pick Up Box (L300),LOC001,LOC005,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,17,Blind Van,LOC001,LOC006,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,18,Light Truck Box (CDE 4 Roda),LOC001,LOC006,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,19,Medium Truck Box (CDD 6 Roda),LOC001,LOC006,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,20,Pick Up Box (L300),LOC001,LOC006,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,21,Blind Van,LOC001,LOC007,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,22,Light Truck Box (CDE 4 Roda),LOC001,LOC007,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,23,Medium Truck Box (CDD 6 Roda),LOC001,LOC007,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,24,Pick Up Box (L300),LOC001,LOC007,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,25,Blind Van,LOC001,LOC008,13,1.10,14.30,15,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,26,Light Truck Box (CDE 4 Roda),LOC001,LOC008,13,1.10,14.30,15,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,27,Medium Truck Box (CDD 6 Roda),LOC001,LOC008,13,1.10,14.30,15,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,28,Pick Up Box (L300),LOC001,LOC008,13,1.10,14.30,15,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,29,Blind Van,LOC001,LOC009,13,1.10,14.30,15,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,30,Light Truck Box (CDE 4 Roda),LOC001,LOC009,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,31,Medium Truck Box (CDD 6 Roda),LOC001,LOC009,13,1.10,14.30,15,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,32,Pick Up Box (L300),LOC001,LOC009,11,1.10,12.10,13,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,33,Blind Van,LOC001,LOC010,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,34,Light Truck Box (CDE 4 Roda),LOC001,LOC010,3,1.10,3.30,4,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,35,Medium Truck Box (CDD 6 Roda),LOC001,LOC010,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,36,Pick Up Box (L300),LOC001,LOC010,3,1.10,3.30,4,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,37,Blind Van,LOC001,LOC011,82,1.10,90.20,91,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,38,Light Truck Box (CDE 4 Roda),LOC001,LOC011,72,1.10,79.20,80,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,39,Medium Truck Box (CDD 6 Roda),LOC001,LOC011,83,1.10,91.30,92,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,40,Pick Up Box (L300),LOC001,LOC011,69,1.10,75.90,76,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,41,Blind Van,LOC001,LOC012,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,42,Light Truck Box (CDE 4 Roda),LOC001,LOC012,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,43,Medium Truck Box (CDD 6 Roda),LOC001,LOC012,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,44,Pick Up Box (L300),LOC001,LOC012,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,45,Blind Van,LOC001,LOC013,34,1.10,37.40,38,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,46,Light Truck Box (CDE 4 Roda),LOC001,LOC013,34,1.10,37.40,38,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,47,Medium Truck Box (CDD 6 Roda),LOC001,LOC013,34,1.10,37.40,38,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,48,Pick Up Box (L300),LOC001,LOC013,34,1.10,37.40,38,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,49,Blind Van,LOC001,LOC014,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,50,Light Truck Box (CDE 4 Roda),LOC001,LOC014,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,51,Medium Truck Box (CDD 6 Roda),LOC001,LOC014,30,1.10,33.00,33,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,52,Pick Up Box (L300),LOC001,LOC014,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,53,Blind Van,LOC002,LOC001,20,1.10,22.00,22,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,54,Light Truck Box (CDE 4 Roda),LOC002,LOC001,20,1.10,22.00,22,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,55,Medium Truck Box (CDD 6 Roda),LOC002,LOC001,20,1.10,22.00,22,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,56,Pick Up Box (L300),LOC002,LOC001,20,1.10,22.00,22,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,57,Blind Van,LOC002,LOC003,19,1.10,20.90,21,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,58,Light Truck Box (CDE 4 Roda),LOC002,LOC003,19,1.10,20.90,21,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,59,Medium Truck Box (CDD 6 Roda),LOC002,LOC003,19,1.10,20.90,21,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,60,Pick Up Box (L300),LOC002,LOC003,19,1.10,20.90,21,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,61,Blind Van,LOC002,LOC004,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,62,Light Truck Box (CDE 4 Roda),LOC002,LOC004,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,63,Medium Truck Box (CDD 6 Roda),LOC002,LOC004,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,64,Pick Up Box (L300),LOC002,LOC004,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,65,Blind Van,LOC002,LOC005,55,1.10,60.50,61,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,66,Light Truck Box (CDE 4 Roda),LOC002,LOC005,48,1.10,52.80,53,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,67,Medium Truck Box (CDD 6 Roda),LOC002,LOC005,55,1.10,60.50,61,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,68,Pick Up Box (L300),LOC002,LOC005,46,1.10,50.60,51,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,69,Blind Van,LOC002,LOC006,30,1.10,33.00,33,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,70,Light Truck Box (CDE 4 Roda),LOC002,LOC006,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,71,Medium Truck Box (CDD 6 Roda),LOC002,LOC006,31,1.10,34.10,35,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,72,Pick Up Box (L300),LOC002,LOC006,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,73,Blind Van,LOC002,LOC007,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,74,Light Truck Box (CDE 4 Roda),LOC002,LOC007,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,75,Medium Truck Box (CDD 6 Roda),LOC002,LOC007,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,76,Pick Up Box (L300),LOC002,LOC007,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,77,Blind Van,LOC002,LOC008,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,78,Light Truck Box (CDE 4 Roda),LOC002,LOC008,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,79,Medium Truck Box (CDD 6 Roda),LOC002,LOC008,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,80,Pick Up Box (L300),LOC002,LOC008,20,1.10,22.00,22,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,81,Blind Van,LOC002,LOC009,39,1.10,42.90,43,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,82,Light Truck Box (CDE 4 Roda),LOC002,LOC009,34,1.10,37.40,38,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,83,Medium Truck Box (CDD 6 Roda),LOC002,LOC009,39,1.10,42.90,43,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,84,Pick Up Box (L300),LOC002,LOC009,32,1.10,35.20,36,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,85,Blind Van,LOC002,LOC010,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,86,Light Truck Box (CDE 4 Roda),LOC002,LOC010,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,87,Medium Truck Box (CDD 6 Roda),LOC002,LOC010,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,88,Pick Up Box (L300),LOC002,LOC010,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,89,Blind Van,LOC002,LOC011,105,1.10,115.50,116,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,90,Light Truck Box (CDE 4 Roda),LOC002,LOC011,92,1.10,101.20,102,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,91,Medium Truck Box (CDD 6 Roda),LOC002,LOC011,105,1.10,115.50,116,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,92,Pick Up Box (L300),LOC002,LOC011,88,1.10,96.80,97,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,93,Blind Van,LOC002,LOC012,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,94,Light Truck Box (CDE 4 Roda),LOC002,LOC012,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,95,Medium Truck Box (CDD 6 Roda),LOC002,LOC012,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,96,Pick Up Box (L300),LOC002,LOC012,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,97,Blind Van,LOC002,LOC013,69,1.10,75.90,76,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,98,Light Truck Box (CDE 4 Roda),LOC002,LOC013,60,1.10,66.00,66,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,99,Medium Truck Box (CDD 6 Roda),LOC002,LOC013,69,1.10,75.90,76,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,100,Pick Up Box (L300),LOC002,LOC013,58,1.10,63.80,64,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,101,Blind Van,LOC002,LOC014,32,1.10,35.20,36,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,102,Light Truck Box (CDE 4 Roda),LOC002,LOC014,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,103,Medium Truck Box (CDD 6 Roda),LOC002,LOC014,32,1.10,35.20,36,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,104,Pick Up Box (L300),LOC002,LOC014,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,105,Blind Van,LOC003,LOC001,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,106,Light Truck Box (CDE 4 Roda),LOC003,LOC001,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,107,Medium Truck Box (CDD 6 Roda),LOC003,LOC001,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,108,Pick Up Box (L300),LOC003,LOC001,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,109,Blind Van,LOC003,LOC002,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,110,Light Truck Box (CDE 4 Roda),LOC003,LOC002,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,111,Medium Truck Box (CDD 6 Roda),LOC003,LOC002,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,112,Pick Up Box (L300),LOC003,LOC002,20,1.10,22.00,22,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,113,Blind Van,LOC003,LOC004,11,1.10,12.10,13,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,114,Light Truck Box (CDE 4 Roda),LOC003,LOC004,11,1.10,12.10,13,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,115,Medium Truck Box (CDD 6 Roda),LOC003,LOC004,11,1.10,12.10,13,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,116,Pick Up Box (L300),LOC003,LOC004,11,1.10,12.10,13,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,117,Blind Van,LOC003,LOC005,32,1.10,35.20,36,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,118,Light Truck Box (CDE 4 Roda),LOC003,LOC005,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,119,Medium Truck Box (CDD 6 Roda),LOC003,LOC005,32,1.10,35.20,36,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,120,Pick Up Box (L300),LOC003,LOC005,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,121,Blind Van,LOC003,LOC006,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,122,Light Truck Box (CDE 4 Roda),LOC003,LOC006,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,123,Medium Truck Box (CDD 6 Roda),LOC003,LOC006,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,124,Pick Up Box (L300),LOC003,LOC006,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,125,Blind Van,LOC003,LOC007,10,1.10,11.00,11,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,126,Light Truck Box (CDE 4 Roda),LOC003,LOC007,10,1.10,11.00,11,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,127,Medium Truck Box (CDD 6 Roda),LOC003,LOC007,10,1.10,11.00,11,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,128,Pick Up Box (L300),LOC003,LOC007,10,1.10,11.00,11,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,129,Blind Van,LOC003,LOC008,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,130,Light Truck Box (CDE 4 Roda),LOC003,LOC008,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,131,Medium Truck Box (CDD 6 Roda),LOC003,LOC008,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,132,Pick Up Box (L300),LOC003,LOC008,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,133,Blind Van,LOC003,LOC009,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,134,Light Truck Box (CDE 4 Roda),LOC003,LOC009,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,135,Medium Truck Box (CDD 6 Roda),LOC003,LOC009,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,136,Pick Up Box (L300),LOC003,LOC009,15,1.10,16.50,17,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,137,Blind Van,LOC003,LOC010,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,138,Light Truck Box (CDE 4 Roda),LOC003,LOC010,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,139,Medium Truck Box (CDD 6 Roda),LOC003,LOC010,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,140,Pick Up Box (L300),LOC003,LOC010,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,141,Blind Van,LOC003,LOC011,87,1.10,95.70,96,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,142,Light Truck Box (CDE 4 Roda),LOC003,LOC011,76,1.10,83.60,84,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,143,Medium Truck Box (CDD 6 Roda),LOC003,LOC011,87,1.10,95.70,96,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,144,Pick Up Box (L300),LOC003,LOC011,73,1.10,80.30,81,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,145,Blind Van,LOC003,LOC012,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,146,Light Truck Box (CDE 4 Roda),LOC003,LOC012,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,147,Medium Truck Box (CDD 6 Roda),LOC003,LOC012,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,148,Pick Up Box (L300),LOC003,LOC012,20,1.10,22.00,22,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,149,Blind Van,LOC003,LOC013,61,1.10,67.10,68,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,150,Light Truck Box (CDE 4 Roda),LOC003,LOC013,53,1.10,58.30,59,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,151,Medium Truck Box (CDD 6 Roda),LOC003,LOC013,61,1.10,67.10,68,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,152,Pick Up Box (L300),LOC003,LOC013,51,1.10,56.10,57,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,153,Blind Van,LOC003,LOC014,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,154,Light Truck Box (CDE 4 Roda),LOC003,LOC014,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,155,Medium Truck Box (CDD 6 Roda),LOC003,LOC014,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,156,Pick Up Box (L300),LOC003,LOC014,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,157,Blind Van,LOC004,LOC001,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,158,Light Truck Box (CDE 4 Roda),LOC004,LOC001,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,159,Medium Truck Box (CDD 6 Roda),LOC004,LOC001,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,160,Pick Up Box (L300),LOC004,LOC001,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,161,Blind Van,LOC004,LOC002,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,162,Light Truck Box (CDE 4 Roda),LOC004,LOC002,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,163,Medium Truck Box (CDD 6 Roda),LOC004,LOC002,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,164,Pick Up Box (L300),LOC004,LOC002,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,165,Blind Van,LOC004,LOC003,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,166,Light Truck Box (CDE 4 Roda),LOC004,LOC003,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,167,Medium Truck Box (CDD 6 Roda),LOC004,LOC003,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,168,Pick Up Box (L300),LOC004,LOC003,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,169,Blind Van,LOC004,LOC005,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,170,Light Truck Box (CDE 4 Roda),LOC004,LOC005,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,171,Medium Truck Box (CDD 6 Roda),LOC004,LOC005,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,172,Pick Up Box (L300),LOC004,LOC005,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,173,Blind Van,LOC004,LOC006,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,174,Light Truck Box (CDE 4 Roda),LOC004,LOC006,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,175,Medium Truck Box (CDD 6 Roda),LOC004,LOC006,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,176,Pick Up Box (L300),LOC004,LOC006,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,177,Blind Van,LOC004,LOC007,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,178,Light Truck Box (CDE 4 Roda),LOC004,LOC007,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,179,Medium Truck Box (CDD 6 Roda),LOC004,LOC007,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,180,Pick Up Box (L300),LOC004,LOC007,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,181,Blind Van,LOC004,LOC008,15,1.10,16.50,17,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,182,Light Truck Box (CDE 4 Roda),LOC004,LOC008,15,1.10,16.50,17,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,183,Medium Truck Box (CDD 6 Roda),LOC004,LOC008,15,1.10,16.50,17,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,184,Pick Up Box (L300),LOC004,LOC008,15,1.10,16.50,17,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,185,Blind Van,LOC004,LOC009,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,186,Light Truck Box (CDE 4 Roda),LOC004,LOC009,10,1.10,11.00,11,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,187,Medium Truck Box (CDD 6 Roda),LOC004,LOC009,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,188,Pick Up Box (L300),LOC004,LOC009,10,1.10,11.00,11,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,189,Blind Van,LOC004,LOC010,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,190,Light Truck Box (CDE 4 Roda),LOC004,LOC010,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,191,Medium Truck Box (CDD 6 Roda),LOC004,LOC010,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,192,Pick Up Box (L300),LOC004,LOC010,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,193,Blind Van,LOC004,LOC011,81,1.10,89.10,90,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,194,Light Truck Box (CDE 4 Roda),LOC004,LOC011,71,1.10,78.10,79,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,195,Medium Truck Box (CDD 6 Roda),LOC004,LOC011,81,1.10,89.10,90,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,196,Pick Up Box (L300),LOC004,LOC011,68,1.10,74.80,75,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,197,Blind Van,LOC004,LOC012,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,198,Light Truck Box (CDE 4 Roda),LOC004,LOC012,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,199,Medium Truck Box (CDD 6 Roda),LOC004,LOC012,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,200,Pick Up Box (L300),LOC004,LOC012,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,201,Blind Van,LOC004,LOC013,64,1.10,70.40,71,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,202,Light Truck Box (CDE 4 Roda),LOC004,LOC013,57,1.10,62.70,63,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,203,Medium Truck Box (CDD 6 Roda),LOC004,LOC013,65,1.10,71.50,72,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,204,Pick Up Box (L300),LOC004,LOC013,54,1.10,59.40,60,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,205,Blind Van,LOC004,LOC014,33,1.10,36.30,37,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,206,Light Truck Box (CDE 4 Roda),LOC004,LOC014,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,207,Medium Truck Box (CDD 6 Roda),LOC004,LOC014,33,1.10,36.30,37,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,208,Pick Up Box (L300),LOC004,LOC014,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,209,Blind Van,LOC005,LOC001,19,1.10,20.90,21,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,210,Light Truck Box (CDE 4 Roda),LOC005,LOC001,19,1.10,20.90,21,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,211,Medium Truck Box (CDD 6 Roda),LOC005,LOC001,19,1.10,20.90,21,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,212,Pick Up Box (L300),LOC005,LOC001,19,1.10,20.90,21,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,213,Blind Van,LOC005,LOC002,55,1.10,60.50,61,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,214,Light Truck Box (CDE 4 Roda),LOC005,LOC002,48,1.10,52.80,53,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,215,Medium Truck Box (CDD 6 Roda),LOC005,LOC002,55,1.10,60.50,61,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,216,Pick Up Box (L300),LOC005,LOC002,46,1.10,50.60,51,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,217,Blind Van,LOC005,LOC003,32,1.10,35.20,36,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,218,Light Truck Box (CDE 4 Roda),LOC005,LOC003,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,219,Medium Truck Box (CDD 6 Roda),LOC005,LOC003,32,1.10,35.20,36,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,220,Pick Up Box (L300),LOC005,LOC003,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,221,Blind Van,LOC005,LOC004,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,222,Light Truck Box (CDE 4 Roda),LOC005,LOC004,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,223,Medium Truck Box (CDD 6 Roda),LOC005,LOC004,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,224,Pick Up Box (L300),LOC005,LOC004,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,225,Blind Van,LOC005,LOC006,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,226,Light Truck Box (CDE 4 Roda),LOC005,LOC006,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,227,Medium Truck Box (CDD 6 Roda),LOC005,LOC006,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,228,Pick Up Box (L300),LOC005,LOC006,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,229,Blind Van,LOC005,LOC007,30,1.10,33.00,33,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,230,Light Truck Box (CDE 4 Roda),LOC005,LOC007,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,231,Medium Truck Box (CDD 6 Roda),LOC005,LOC007,31,1.10,34.10,35,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,232,Pick Up Box (L300),LOC005,LOC007,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,233,Blind Van,LOC005,LOC008,31,1.10,34.10,35,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,234,Light Truck Box (CDE 4 Roda),LOC005,LOC008,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,235,Medium Truck Box (CDD 6 Roda),LOC005,LOC008,31,1.10,34.10,35,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,236,Pick Up Box (L300),LOC005,LOC008,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,237,Blind Van,LOC005,LOC009,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,238,Light Truck Box (CDE 4 Roda),LOC005,LOC009,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,239,Medium Truck Box (CDD 6 Roda),LOC005,LOC009,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,240,Pick Up Box (L300),LOC005,LOC009,15,1.10,16.50,17,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,241,Blind Van,LOC005,LOC010,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,242,Light Truck Box (CDE 4 Roda),LOC005,LOC010,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,243,Medium Truck Box (CDD 6 Roda),LOC005,LOC010,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,244,Pick Up Box (L300),LOC005,LOC010,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,245,Blind Van,LOC005,LOC011,62,1.10,68.20,69,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,246,Light Truck Box (CDE 4 Roda),LOC005,LOC011,54,1.10,59.40,60,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,247,Medium Truck Box (CDD 6 Roda),LOC005,LOC011,62,1.10,68.20,69,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,248,Pick Up Box (L300),LOC005,LOC011,52,1.10,57.20,58,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,249,Blind Van,LOC005,LOC012,49,1.10,53.90,54,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,250,Light Truck Box (CDE 4 Roda),LOC005,LOC012,43,1.10,47.30,48,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,251,Medium Truck Box (CDD 6 Roda),LOC005,LOC012,49,1.10,53.90,54,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,252,Pick Up Box (L300),LOC005,LOC012,41,1.10,45.10,46,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,253,Blind Van,LOC005,LOC013,69,1.10,75.90,76,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,254,Light Truck Box (CDE 4 Roda),LOC005,LOC013,61,1.10,67.10,68,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,255,Medium Truck Box (CDD 6 Roda),LOC005,LOC013,70,1.10,77.00,77,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,256,Pick Up Box (L300),LOC005,LOC013,58,1.10,63.80,64,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,257,Blind Van,LOC005,LOC014,51,1.10,56.10,57,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,258,Light Truck Box (CDE 4 Roda),LOC005,LOC014,45,1.10,49.50,50,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,259,Medium Truck Box (CDD 6 Roda),LOC005,LOC014,51,1.10,56.10,57,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,260,Pick Up Box (L300),LOC005,LOC014,43,1.10,47.30,48,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,261,Blind Van,LOC006,LOC001,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,262,Light Truck Box (CDE 4 Roda),LOC006,LOC001,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,263,Medium Truck Box (CDD 6 Roda),LOC006,LOC001,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,264,Pick Up Box (L300),LOC006,LOC001,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,265,Blind Van,LOC006,LOC002,30,1.10,33.00,33,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,266,Light Truck Box (CDE 4 Roda),LOC006,LOC002,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,267,Medium Truck Box (CDD 6 Roda),LOC006,LOC002,31,1.10,34.10,35,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,268,Pick Up Box (L300),LOC006,LOC002,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,269,Blind Van,LOC006,LOC003,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,270,Light Truck Box (CDE 4 Roda),LOC006,LOC003,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,271,Medium Truck Box (CDD 6 Roda),LOC006,LOC003,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,272,Pick Up Box (L300),LOC006,LOC003,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,273,Blind Van,LOC006,LOC004,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,274,Light Truck Box (CDE 4 Roda),LOC006,LOC004,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,275,Medium Truck Box (CDD 6 Roda),LOC006,LOC004,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,276,Pick Up Box (L300),LOC006,LOC004,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,277,Blind Van,LOC006,LOC005,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,278,Light Truck Box (CDE 4 Roda),LOC006,LOC005,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,279,Medium Truck Box (CDD 6 Roda),LOC006,LOC005,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,280,Pick Up Box (L300),LOC006,LOC005,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,281,Blind Van,LOC006,LOC007,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,282,Light Truck Box (CDE 4 Roda),LOC006,LOC007,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,283,Medium Truck Box (CDD 6 Roda),LOC006,LOC007,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,284,Pick Up Box (L300),LOC006,LOC007,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,285,Blind Van,LOC006,LOC008,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,286,Light Truck Box (CDE 4 Roda),LOC006,LOC008,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,287,Medium Truck Box (CDD 6 Roda),LOC006,LOC008,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,288,Pick Up Box (L300),LOC006,LOC008,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,289,Blind Van,LOC006,LOC009,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,290,Light Truck Box (CDE 4 Roda),LOC006,LOC009,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,291,Medium Truck Box (CDD 6 Roda),LOC006,LOC009,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,292,Pick Up Box (L300),LOC006,LOC009,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,293,Blind Van,LOC006,LOC010,3,1.10,3.30,4,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,294,Light Truck Box (CDE 4 Roda),LOC006,LOC010,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,295,Medium Truck Box (CDD 6 Roda),LOC006,LOC010,3,1.10,3.30,4,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,296,Pick Up Box (L300),LOC006,LOC010,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,297,Blind Van,LOC006,LOC011,83,1.10,91.30,92,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,298,Light Truck Box (CDE 4 Roda),LOC006,LOC011,73,1.10,80.30,81,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,299,Medium Truck Box (CDD 6 Roda),LOC006,LOC011,84,1.10,92.40,93,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,300,Pick Up Box (L300),LOC006,LOC011,70,1.10,77.00,77,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,301,Blind Van,LOC006,LOC012,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,302,Light Truck Box (CDE 4 Roda),LOC006,LOC012,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,303,Medium Truck Box (CDD 6 Roda),LOC006,LOC012,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,304,Pick Up Box (L300),LOC006,LOC012,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,305,Blind Van,LOC006,LOC013,58,1.10,63.80,64,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,306,Light Truck Box (CDE 4 Roda),LOC006,LOC013,51,1.10,56.10,57,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,307,Medium Truck Box (CDD 6 Roda),LOC006,LOC013,58,1.10,63.80,64,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,308,Pick Up Box (L300),LOC006,LOC013,49,1.10,53.90,54,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,309,Blind Van,LOC006,LOC014,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,310,Light Truck Box (CDE 4 Roda),LOC006,LOC014,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,311,Medium Truck Box (CDD 6 Roda),LOC006,LOC014,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,312,Pick Up Box (L300),LOC006,LOC014,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,313,Blind Van,LOC007,LOC001,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,314,Light Truck Box (CDE 4 Roda),LOC007,LOC001,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,315,Medium Truck Box (CDD 6 Roda),LOC007,LOC001,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,316,Pick Up Box (L300),LOC007,LOC001,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,317,Blind Van,LOC007,LOC002,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,318,Light Truck Box (CDE 4 Roda),LOC007,LOC002,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,319,Medium Truck Box (CDD 6 Roda),LOC007,LOC002,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,320,Pick Up Box (L300),LOC007,LOC002,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,321,Blind Van,LOC007,LOC003,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,322,Light Truck Box (CDE 4 Roda),LOC007,LOC003,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,323,Medium Truck Box (CDD 6 Roda),LOC007,LOC003,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,324,Pick Up Box (L300),LOC007,LOC003,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,325,Blind Van,LOC007,LOC004,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,326,Light Truck Box (CDE 4 Roda),LOC007,LOC004,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,327,Medium Truck Box (CDD 6 Roda),LOC007,LOC004,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,328,Pick Up Box (L300),LOC007,LOC004,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,329,Blind Van,LOC007,LOC005,30,1.10,33.00,33,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,330,Light Truck Box (CDE 4 Roda),LOC007,LOC005,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,331,Medium Truck Box (CDD 6 Roda),LOC007,LOC005,31,1.10,34.10,35,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,332,Pick Up Box (L300),LOC007,LOC005,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,333,Blind Van,LOC007,LOC006,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,334,Light Truck Box (CDE 4 Roda),LOC007,LOC006,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,335,Medium Truck Box (CDD 6 Roda),LOC007,LOC006,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,336,Pick Up Box (L300),LOC007,LOC006,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,337,Blind Van,LOC007,LOC008,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,338,Light Truck Box (CDE 4 Roda),LOC007,LOC008,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,339,Medium Truck Box (CDD 6 Roda),LOC007,LOC008,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,340,Pick Up Box (L300),LOC007,LOC008,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,341,Blind Van,LOC007,LOC009,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,342,Light Truck Box (CDE 4 Roda),LOC007,LOC009,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,343,Medium Truck Box (CDD 6 Roda),LOC007,LOC009,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,344,Pick Up Box (L300),LOC007,LOC009,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,345,Blind Van,LOC007,LOC010,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,346,Light Truck Box (CDE 4 Roda),LOC007,LOC010,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,347,Medium Truck Box (CDD 6 Roda),LOC007,LOC010,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,348,Pick Up Box (L300),LOC007,LOC010,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,349,Blind Van,LOC007,LOC011,86,1.10,94.60,95,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,350,Light Truck Box (CDE 4 Roda),LOC007,LOC011,75,1.10,82.50,83,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,351,Medium Truck Box (CDD 6 Roda),LOC007,LOC011,86,1.10,94.60,95,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,352,Pick Up Box (L300),LOC007,LOC011,72,1.10,79.20,80,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,353,Blind Van,LOC007,LOC012,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,354,Light Truck Box (CDE 4 Roda),LOC007,LOC012,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,355,Medium Truck Box (CDD 6 Roda),LOC007,LOC012,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,356,Pick Up Box (L300),LOC007,LOC012,20,1.10,22.00,22,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,357,Blind Van,LOC007,LOC013,60,1.10,66.00,66,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,358,Light Truck Box (CDE 4 Roda),LOC007,LOC013,53,1.10,58.30,59,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,359,Medium Truck Box (CDD 6 Roda),LOC007,LOC013,60,1.10,66.00,66,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,360,Pick Up Box (L300),LOC007,LOC013,50,1.10,55.00,55,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,361,Blind Van,LOC007,LOC014,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,362,Light Truck Box (CDE 4 Roda),LOC007,LOC014,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,363,Medium Truck Box (CDD 6 Roda),LOC007,LOC014,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,364,Pick Up Box (L300),LOC007,LOC014,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,365,Blind Van,LOC008,LOC001,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,366,Light Truck Box (CDE 4 Roda),LOC008,LOC001,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,367,Medium Truck Box (CDD 6 Roda),LOC008,LOC001,9,1.10,9.90,10,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,368,Pick Up Box (L300),LOC008,LOC001,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,369,Blind Van,LOC008,LOC002,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,370,Light Truck Box (CDE 4 Roda),LOC008,LOC002,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,371,Medium Truck Box (CDD 6 Roda),LOC008,LOC002,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,372,Pick Up Box (L300),LOC008,LOC002,20,1.10,22.00,22,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,373,Blind Van,LOC008,LOC003,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,374,Light Truck Box (CDE 4 Roda),LOC008,LOC003,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,375,Medium Truck Box (CDD 6 Roda),LOC008,LOC003,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,376,Pick Up Box (L300),LOC008,LOC003,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,377,Blind Van,LOC008,LOC004,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,378,Light Truck Box (CDE 4 Roda),LOC008,LOC004,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,379,Medium Truck Box (CDD 6 Roda),LOC008,LOC004,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,380,Pick Up Box (L300),LOC008,LOC004,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,381,Blind Van,LOC008,LOC005,31,1.10,34.10,35,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,382,Light Truck Box (CDE 4 Roda),LOC008,LOC005,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,383,Medium Truck Box (CDD 6 Roda),LOC008,LOC005,31,1.10,34.10,35,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,384,Pick Up Box (L300),LOC008,LOC005,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,385,Blind Van,LOC008,LOC006,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,386,Light Truck Box (CDE 4 Roda),LOC008,LOC006,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,387,Medium Truck Box (CDD 6 Roda),LOC008,LOC006,7,1.10,7.70,8,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,388,Pick Up Box (L300),LOC008,LOC006,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,389,Blind Van,LOC008,LOC007,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,390,Light Truck Box (CDE 4 Roda),LOC008,LOC007,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,391,Medium Truck Box (CDD 6 Roda),LOC008,LOC007,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,392,Pick Up Box (L300),LOC008,LOC007,8,1.10,8.80,9,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,393,Blind Van,LOC008,LOC009,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,394,Light Truck Box (CDE 4 Roda),LOC008,LOC009,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,395,Medium Truck Box (CDD 6 Roda),LOC008,LOC009,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,396,Pick Up Box (L300),LOC008,LOC009,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,397,Blind Van,LOC008,LOC010,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,398,Light Truck Box (CDE 4 Roda),LOC008,LOC010,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,399,Medium Truck Box (CDD 6 Roda),LOC008,LOC010,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,400,Pick Up Box (L300),LOC008,LOC010,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,401,Blind Van,LOC008,LOC011,85,1.10,93.50,94,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,402,Light Truck Box (CDE 4 Roda),LOC008,LOC011,75,1.10,82.50,83,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,403,Medium Truck Box (CDD 6 Roda),LOC008,LOC011,86,1.10,94.60,95,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,404,Pick Up Box (L300),LOC008,LOC011,72,1.10,79.20,80,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,405,Blind Van,LOC008,LOC012,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,406,Light Truck Box (CDE 4 Roda),LOC008,LOC012,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,407,Medium Truck Box (CDD 6 Roda),LOC008,LOC012,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,408,Pick Up Box (L300),LOC008,LOC012,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,409,Blind Van,LOC008,LOC013,61,1.10,67.10,68,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,410,Light Truck Box (CDE 4 Roda),LOC008,LOC013,54,1.10,59.40,60,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,411,Medium Truck Box (CDD 6 Roda),LOC008,LOC013,62,1.10,68.20,69,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,412,Pick Up Box (L300),LOC008,LOC013,52,1.10,57.20,58,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,413,Blind Van,LOC008,LOC014,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,414,Light Truck Box (CDE 4 Roda),LOC008,LOC014,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,415,Medium Truck Box (CDD 6 Roda),LOC008,LOC014,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,416,Pick Up Box (L300),LOC008,LOC014,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,417,Blind Van,LOC009,LOC001,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,418,Light Truck Box (CDE 4 Roda),LOC009,LOC001,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,419,Medium Truck Box (CDD 6 Roda),LOC009,LOC001,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,420,Pick Up Box (L300),LOC009,LOC001,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,421,Blind Van,LOC009,LOC002,39,1.10,42.90,43,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,422,Light Truck Box (CDE 4 Roda),LOC009,LOC002,34,1.10,37.40,38,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,423,Medium Truck Box (CDD 6 Roda),LOC009,LOC002,39,1.10,42.90,43,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,424,Pick Up Box (L300),LOC009,LOC002,32,1.10,35.20,36,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,425,Blind Van,LOC009,LOC003,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,426,Light Truck Box (CDE 4 Roda),LOC009,LOC003,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,427,Medium Truck Box (CDD 6 Roda),LOC009,LOC003,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,428,Pick Up Box (L300),LOC009,LOC003,15,1.10,16.50,17,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,429,Blind Van,LOC009,LOC004,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,430,Light Truck Box (CDE 4 Roda),LOC009,LOC004,10,1.10,11.00,11,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,431,Medium Truck Box (CDD 6 Roda),LOC009,LOC004,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,432,Pick Up Box (L300),LOC009,LOC004,10,1.10,11.00,11,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,433,Blind Van,LOC009,LOC005,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,434,Light Truck Box (CDE 4 Roda),LOC009,LOC005,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,435,Medium Truck Box (CDD 6 Roda),LOC009,LOC005,18,1.10,19.80,20,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,436,Pick Up Box (L300),LOC009,LOC005,15,1.10,16.50,17,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,437,Blind Van,LOC009,LOC006,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,438,Light Truck Box (CDE 4 Roda),LOC009,LOC006,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,439,Medium Truck Box (CDD 6 Roda),LOC009,LOC006,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,440,Pick Up Box (L300),LOC009,LOC006,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,441,Blind Van,LOC009,LOC007,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,442,Light Truck Box (CDE 4 Roda),LOC009,LOC007,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,443,Medium Truck Box (CDD 6 Roda),LOC009,LOC007,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,444,Pick Up Box (L300),LOC009,LOC007,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,445,Blind Van,LOC009,LOC008,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,446,Light Truck Box (CDE 4 Roda),LOC009,LOC008,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,447,Medium Truck Box (CDD 6 Roda),LOC009,LOC008,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,448,Pick Up Box (L300),LOC009,LOC008,14,1.10,15.40,16,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,449,Blind Van,LOC009,LOC010,13,1.10,14.30,15,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,450,Light Truck Box (CDE 4 Roda),LOC009,LOC010,12,1.10,13.20,14,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,451,Medium Truck Box (CDD 6 Roda),LOC009,LOC010,13,1.10,14.30,15,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,452,Pick Up Box (L300),LOC009,LOC010,11,1.10,12.10,13,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,453,Blind Van,LOC009,LOC011,70,1.10,77.00,77,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,454,Light Truck Box (CDE 4 Roda),LOC009,LOC011,62,1.10,68.20,69,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,455,Medium Truck Box (CDD 6 Roda),LOC009,LOC011,70,1.10,77.00,77,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,456,Pick Up Box (L300),LOC009,LOC011,59,1.10,64.90,65,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,457,Blind Van,LOC009,LOC012,39,1.10,42.90,43,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,458,Light Truck Box (CDE 4 Roda),LOC009,LOC012,34,1.10,37.40,38,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,459,Medium Truck Box (CDD 6 Roda),LOC009,LOC012,39,1.10,42.90,43,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,460,Pick Up Box (L300),LOC009,LOC012,33,1.10,36.30,37,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,461,Blind Van,LOC009,LOC013,69,1.10,75.90,76,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,462,Light Truck Box (CDE 4 Roda),LOC009,LOC013,61,1.10,67.10,68,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,463,Medium Truck Box (CDD 6 Roda),LOC009,LOC013,70,1.10,77.00,77,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,464,Pick Up Box (L300),LOC009,LOC013,58,1.10,63.80,64,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,465,Blind Van,LOC009,LOC014,42,1.10,46.20,47,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,466,Light Truck Box (CDE 4 Roda),LOC009,LOC014,37,1.10,40.70,41,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,467,Medium Truck Box (CDD 6 Roda),LOC009,LOC014,42,1.10,46.20,47,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,468,Pick Up Box (L300),LOC009,LOC014,35,1.10,38.50,39,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,469,Blind Van,LOC010,LOC001,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,470,Light Truck Box (CDE 4 Roda),LOC010,LOC001,3,1.10,3.30,4,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,471,Medium Truck Box (CDD 6 Roda),LOC010,LOC001,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,472,Pick Up Box (L300),LOC010,LOC001,3,1.10,3.30,4,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,473,Blind Van,LOC010,LOC002,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,474,Light Truck Box (CDE 4 Roda),LOC010,LOC002,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,475,Medium Truck Box (CDD 6 Roda),LOC010,LOC002,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,476,Pick Up Box (L300),LOC010,LOC002,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,477,Blind Van,LOC010,LOC003,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,478,Light Truck Box (CDE 4 Roda),LOC010,LOC003,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,479,Medium Truck Box (CDD 6 Roda),LOC010,LOC003,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,480,Pick Up Box (L300),LOC010,LOC003,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,481,Blind Van,LOC010,LOC004,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,482,Light Truck Box (CDE 4 Roda),LOC010,LOC004,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,483,Medium Truck Box (CDD 6 Roda),LOC010,LOC004,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,484,Pick Up Box (L300),LOC010,LOC004,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,485,Blind Van,LOC010,LOC005,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,486,Light Truck Box (CDE 4 Roda),LOC010,LOC005,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,487,Medium Truck Box (CDD 6 Roda),LOC010,LOC005,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,488,Pick Up Box (L300),LOC010,LOC005,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,489,Blind Van,LOC010,LOC006,3,1.10,3.30,4,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,490,Light Truck Box (CDE 4 Roda),LOC010,LOC006,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,491,Medium Truck Box (CDD 6 Roda),LOC010,LOC006,3,1.10,3.30,4,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,492,Pick Up Box (L300),LOC010,LOC006,2,1.10,2.20,3,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,493,Blind Van,LOC010,LOC007,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,494,Light Truck Box (CDE 4 Roda),LOC010,LOC007,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,495,Medium Truck Box (CDD 6 Roda),LOC010,LOC007,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,496,Pick Up Box (L300),LOC010,LOC007,4,1.10,4.40,5,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,497,Blind Van,LOC010,LOC008,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,498,Light Truck Box (CDE 4 Roda),LOC010,LOC008,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,499,Medium Truck Box (CDD 6 Roda),LOC010,LOC008,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,500,Pick Up Box (L300),LOC010,LOC008,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,501,Blind Van,LOC010,LOC009,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,502,Light Truck Box (CDE 4 Roda),LOC010,LOC009,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,503,Medium Truck Box (CDD 6 Roda),LOC010,LOC009,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,504,Pick Up Box (L300),LOC010,LOC009,16,1.10,17.60,18,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,505,Blind Van,LOC010,LOC011,83,1.10,91.30,92,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,506,Light Truck Box (CDE 4 Roda),LOC010,LOC011,73,1.10,80.30,81,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,507,Medium Truck Box (CDD 6 Roda),LOC010,LOC011,83,1.10,91.30,92,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,508,Pick Up Box (L300),LOC010,LOC011,69,1.10,75.90,76,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,509,Blind Van,LOC010,LOC012,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,510,Light Truck Box (CDE 4 Roda),LOC010,LOC012,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,511,Medium Truck Box (CDD 6 Roda),LOC010,LOC012,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,512,Pick Up Box (L300),LOC010,LOC012,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,513,Blind Van,LOC010,LOC013,60,1.10,66.00,66,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,514,Light Truck Box (CDE 4 Roda),LOC010,LOC013,53,1.10,58.30,59,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,515,Medium Truck Box (CDD 6 Roda),LOC010,LOC013,60,1.10,66.00,66,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,516,Pick Up Box (L300),LOC010,LOC013,50,1.10,55.00,55,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,517,Blind Van,LOC010,LOC014,30,1.10,33.00,33,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,518,Light Truck Box (CDE 4 Roda),LOC010,LOC014,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,519,Medium Truck Box (CDD 6 Roda),LOC010,LOC014,30,1.10,33.00,33,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,520,Pick Up Box (L300),LOC010,LOC014,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,521,Blind Van,LOC011,LOC001,82,1.10,90.20,91,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,522,Light Truck Box (CDE 4 Roda),LOC011,LOC001,72,1.10,79.20,80,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,523,Medium Truck Box (CDD 6 Roda),LOC011,LOC001,83,1.10,91.30,92,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,524,Pick Up Box (L300),LOC011,LOC001,69,1.10,75.90,76,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,525,Blind Van,LOC011,LOC002,105,1.10,115.50,116,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,526,Light Truck Box (CDE 4 Roda),LOC011,LOC002,92,1.10,101.20,102,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,527,Medium Truck Box (CDD 6 Roda),LOC011,LOC002,105,1.10,115.50,116,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,528,Pick Up Box (L300),LOC011,LOC002,88,1.10,96.80,97,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,529,Blind Van,LOC011,LOC003,87,1.10,95.70,96,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,530,Light Truck Box (CDE 4 Roda),LOC011,LOC003,76,1.10,83.60,84,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,531,Medium Truck Box (CDD 6 Roda),LOC011,LOC003,87,1.10,95.70,96,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,532,Pick Up Box (L300),LOC011,LOC003,73,1.10,80.30,81,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,533,Blind Van,LOC011,LOC004,81,1.10,89.10,90,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,534,Light Truck Box (CDE 4 Roda),LOC011,LOC004,71,1.10,78.10,79,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,535,Medium Truck Box (CDD 6 Roda),LOC011,LOC004,81,1.10,89.10,90,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,536,Pick Up Box (L300),LOC011,LOC004,68,1.10,74.80,75,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,537,Blind Van,LOC011,LOC005,34,1.10,37.40,38,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,538,Light Truck Box (CDE 4 Roda),LOC011,LOC005,34,1.10,37.40,38,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,539,Medium Truck Box (CDD 6 Roda),LOC011,LOC005,34,1.10,37.40,38,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,540,Pick Up Box (L300),LOC011,LOC005,34,1.10,37.40,38,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,541,Blind Van,LOC011,LOC006,83,1.10,91.30,92,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,542,Light Truck Box (CDE 4 Roda),LOC011,LOC006,73,1.10,80.30,81,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,543,Medium Truck Box (CDD 6 Roda),LOC011,LOC006,84,1.10,92.40,93,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,544,Pick Up Box (L300),LOC011,LOC006,70,1.10,77.00,77,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,545,Blind Van,LOC011,LOC007,86,1.10,94.60,95,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,546,Light Truck Box (CDE 4 Roda),LOC011,LOC007,75,1.10,82.50,83,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,547,Medium Truck Box (CDD 6 Roda),LOC011,LOC007,86,1.10,94.60,95,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,548,Pick Up Box (L300),LOC011,LOC007,72,1.10,79.20,80,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,549,Blind Van,LOC011,LOC008,85,1.10,93.50,94,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,550,Light Truck Box (CDE 4 Roda),LOC011,LOC008,75,1.10,82.50,83,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,551,Medium Truck Box (CDD 6 Roda),LOC011,LOC008,86,1.10,94.60,95,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,552,Pick Up Box (L300),LOC011,LOC008,72,1.10,79.20,80,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,553,Blind Van,LOC011,LOC009,70,1.10,77.00,77,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,554,Light Truck Box (CDE 4 Roda),LOC011,LOC009,62,1.10,68.20,69,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,555,Medium Truck Box (CDD 6 Roda),LOC011,LOC009,70,1.10,77.00,77,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,556,Pick Up Box (L300),LOC011,LOC009,59,1.10,64.90,65,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,557,Blind Van,LOC011,LOC010,83,1.10,91.30,92,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,558,Light Truck Box (CDE 4 Roda),LOC011,LOC010,73,1.10,80.30,81,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,559,Medium Truck Box (CDD 6 Roda),LOC011,LOC010,83,1.10,91.30,92,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,560,Pick Up Box (L300),LOC011,LOC010,69,1.10,75.90,76,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,561,Blind Van,LOC011,LOC012,108,1.10,118.80,119,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,562,Light Truck Box (CDE 4 Roda),LOC011,LOC012,95,1.10,104.50,105,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,563,Medium Truck Box (CDD 6 Roda),LOC011,LOC012,109,1.10,119.90,120,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,564,Pick Up Box (L300),LOC011,LOC012,90,1.10,99.00,99,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,565,Blind Van,LOC011,LOC013,129,1.10,141.90,142,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,566,Light Truck Box (CDE 4 Roda),LOC011,LOC013,114,1.10,125.40,126,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,567,Medium Truck Box (CDD 6 Roda),LOC011,LOC013,130,1.10,143.00,143,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,568,Pick Up Box (L300),LOC011,LOC013,109,1.10,119.90,120,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,569,Blind Van,LOC011,LOC014,111,1.10,122.10,123,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,570,Light Truck Box (CDE 4 Roda),LOC011,LOC014,97,1.10,106.70,107,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,571,Medium Truck Box (CDD 6 Roda),LOC011,LOC014,111,1.10,122.10,123,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,572,Pick Up Box (L300),LOC011,LOC014,93,1.10,102.30,103,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,573,Blind Van,LOC012,LOC001,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,574,Light Truck Box (CDE 4 Roda),LOC012,LOC001,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,575,Medium Truck Box (CDD 6 Roda),LOC012,LOC001,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,576,Pick Up Box (L300),LOC012,LOC001,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,577,Blind Van,LOC012,LOC002,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,578,Light Truck Box (CDE 4 Roda),LOC012,LOC002,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,579,Medium Truck Box (CDD 6 Roda),LOC012,LOC002,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,580,Pick Up Box (L300),LOC012,LOC002,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,581,Blind Van,LOC012,LOC003,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,582,Light Truck Box (CDE 4 Roda),LOC012,LOC003,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,583,Medium Truck Box (CDD 6 Roda),LOC012,LOC003,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,584,Pick Up Box (L300),LOC012,LOC003,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,585,Blind Van,LOC012,LOC004,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,586,Light Truck Box (CDE 4 Roda),LOC012,LOC004,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,587,Medium Truck Box (CDD 6 Roda),LOC012,LOC004,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,588,Pick Up Box (L300),LOC012,LOC004,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,589,Blind Van,LOC012,LOC005,49,1.10,53.90,54,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,590,Light Truck Box (CDE 4 Roda),LOC012,LOC005,43,1.10,47.30,48,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,591,Medium Truck Box (CDD 6 Roda),LOC012,LOC005,49,1.10,53.90,54,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,592,Pick Up Box (L300),LOC012,LOC005,41,1.10,45.10,46,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,593,Blind Van,LOC012,LOC006,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,594,Light Truck Box (CDE 4 Roda),LOC012,LOC006,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,595,Medium Truck Box (CDD 6 Roda),LOC012,LOC006,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,596,Pick Up Box (L300),LOC012,LOC006,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,597,Blind Van,LOC012,LOC007,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,598,Light Truck Box (CDE 4 Roda),LOC012,LOC007,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,599,Medium Truck Box (CDD 6 Roda),LOC012,LOC007,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,600,Pick Up Box (L300),LOC012,LOC007,20,1.10,22.00,22,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,601,Blind Van,LOC012,LOC008,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,602,Light Truck Box (CDE 4 Roda),LOC012,LOC008,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,603,Medium Truck Box (CDD 6 Roda),LOC012,LOC008,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,604,Pick Up Box (L300),LOC012,LOC008,21,1.10,23.10,24,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,605,Blind Van,LOC012,LOC009,39,1.10,42.90,43,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,606,Light Truck Box (CDE 4 Roda),LOC012,LOC009,34,1.10,37.40,38,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,607,Medium Truck Box (CDD 6 Roda),LOC012,LOC009,39,1.10,42.90,43,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,608,Pick Up Box (L300),LOC012,LOC009,33,1.10,36.30,37,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,609,Blind Van,LOC012,LOC010,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,610,Light Truck Box (CDE 4 Roda),LOC012,LOC010,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,611,Medium Truck Box (CDD 6 Roda),LOC012,LOC010,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,612,Pick Up Box (L300),LOC012,LOC010,22,1.10,24.20,25,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,613,Blind Van,LOC012,LOC011,108,1.10,118.80,119,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,614,Light Truck Box (CDE 4 Roda),LOC012,LOC011,95,1.10,104.50,105,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,615,Medium Truck Box (CDD 6 Roda),LOC012,LOC011,109,1.10,119.90,120,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,616,Pick Up Box (L300),LOC012,LOC011,90,1.10,99.00,99,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,617,Blind Van,LOC012,LOC013,43,1.10,47.30,48,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,618,Light Truck Box (CDE 4 Roda),LOC012,LOC013,38,1.10,41.80,42,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,619,Medium Truck Box (CDD 6 Roda),LOC012,LOC013,43,1.10,47.30,48,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,620,Pick Up Box (L300),LOC012,LOC013,36,1.10,39.60,40,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,621,Blind Van,LOC012,LOC014,11,1.10,12.10,13,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,622,Light Truck Box (CDE 4 Roda),LOC012,LOC014,11,1.10,12.10,13,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,623,Medium Truck Box (CDD 6 Roda),LOC012,LOC014,11,1.10,12.10,13,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,624,Pick Up Box (L300),LOC012,LOC014,11,1.10,12.10,13,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,625,Blind Van,LOC013,LOC001,33,1.10,36.30,37,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,626,Light Truck Box (CDE 4 Roda),LOC013,LOC001,33,1.10,36.30,37,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,627,Medium Truck Box (CDD 6 Roda),LOC013,LOC001,33,1.10,36.30,37,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,628,Pick Up Box (L300),LOC013,LOC001,33,1.10,36.30,37,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,629,Blind Van,LOC013,LOC002,69,1.10,75.90,76,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,630,Light Truck Box (CDE 4 Roda),LOC013,LOC002,60,1.10,66.00,66,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,631,Medium Truck Box (CDD 6 Roda),LOC013,LOC002,69,1.10,75.90,76,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,632,Pick Up Box (L300),LOC013,LOC002,58,1.10,63.80,64,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,633,Blind Van,LOC013,LOC003,61,1.10,67.10,68,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,634,Light Truck Box (CDE 4 Roda),LOC013,LOC003,53,1.10,58.30,59,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,635,Medium Truck Box (CDD 6 Roda),LOC013,LOC003,61,1.10,67.10,68,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,636,Pick Up Box (L300),LOC013,LOC003,51,1.10,56.10,57,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,637,Blind Van,LOC013,LOC004,64,1.10,70.40,71,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,638,Light Truck Box (CDE 4 Roda),LOC013,LOC004,57,1.10,62.70,63,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,639,Medium Truck Box (CDD 6 Roda),LOC013,LOC004,65,1.10,71.50,72,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,640,Pick Up Box (L300),LOC013,LOC004,54,1.10,59.40,60,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,641,Blind Van,LOC013,LOC005,69,1.10,75.90,76,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,642,Light Truck Box (CDE 4 Roda),LOC013,LOC005,61,1.10,67.10,68,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,643,Medium Truck Box (CDD 6 Roda),LOC013,LOC005,70,1.10,77.00,77,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,644,Pick Up Box (L300),LOC013,LOC005,58,1.10,63.80,64,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,645,Blind Van,LOC013,LOC006,58,1.10,63.80,64,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,646,Light Truck Box (CDE 4 Roda),LOC013,LOC006,51,1.10,56.10,57,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,647,Medium Truck Box (CDD 6 Roda),LOC013,LOC006,58,1.10,63.80,64,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,648,Pick Up Box (L300),LOC013,LOC006,49,1.10,53.90,54,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,649,Blind Van,LOC013,LOC007,60,1.10,66.00,66,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,650,Light Truck Box (CDE 4 Roda),LOC013,LOC007,53,1.10,58.30,59,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,651,Medium Truck Box (CDD 6 Roda),LOC013,LOC007,60,1.10,66.00,66,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,652,Pick Up Box (L300),LOC013,LOC007,50,1.10,55.00,55,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,653,Blind Van,LOC013,LOC008,61,1.10,67.10,68,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,654,Light Truck Box (CDE 4 Roda),LOC013,LOC008,54,1.10,59.40,60,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,655,Medium Truck Box (CDD 6 Roda),LOC013,LOC008,62,1.10,68.20,69,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,656,Pick Up Box (L300),LOC013,LOC008,52,1.10,57.20,58,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,657,Blind Van,LOC013,LOC009,69,1.10,75.90,76,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,658,Light Truck Box (CDE 4 Roda),LOC013,LOC009,61,1.10,67.10,68,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,659,Medium Truck Box (CDD 6 Roda),LOC013,LOC009,70,1.10,77.00,77,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,660,Pick Up Box (L300),LOC013,LOC009,58,1.10,63.80,64,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,661,Blind Van,LOC013,LOC010,60,1.10,66.00,66,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,662,Light Truck Box (CDE 4 Roda),LOC013,LOC010,53,1.10,58.30,59,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,663,Medium Truck Box (CDD 6 Roda),LOC013,LOC010,60,1.10,66.00,66,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,664,Pick Up Box (L300),LOC013,LOC010,50,1.10,55.00,55,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,665,Blind Van,LOC013,LOC011,129,1.10,141.90,142,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,666,Light Truck Box (CDE 4 Roda),LOC013,LOC011,114,1.10,125.40,126,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,667,Medium Truck Box (CDD 6 Roda),LOC013,LOC011,130,1.10,143.00,143,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,668,Pick Up Box (L300),LOC013,LOC011,109,1.10,119.90,120,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,669,Blind Van,LOC013,LOC012,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,670,Light Truck Box (CDE 4 Roda),LOC013,LOC012,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,671,Medium Truck Box (CDD 6 Roda),LOC013,LOC012,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,672,Pick Up Box (L300),LOC013,LOC012,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,673,Blind Van,LOC013,LOC014,37,1.10,40.70,41,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,674,Light Truck Box (CDE 4 Roda),LOC013,LOC014,33,1.10,36.30,37,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,675,Medium Truck Box (CDD 6 Roda),LOC013,LOC014,38,1.10,41.80,42,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,676,Pick Up Box (L300),LOC013,LOC014,32,1.10,35.20,36,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,677,Blind Van,LOC014,LOC001,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,678,Light Truck Box (CDE 4 Roda),LOC014,LOC001,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,679,Medium Truck Box (CDD 6 Roda),LOC014,LOC001,30,1.10,33.00,33,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,680,Pick Up Box (L300),LOC014,LOC001,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,681,Blind Van,LOC014,LOC002,32,1.10,35.20,36,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,682,Light Truck Box (CDE 4 Roda),LOC014,LOC002,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,683,Medium Truck Box (CDD 6 Roda),LOC014,LOC002,32,1.10,35.20,36,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,684,Pick Up Box (L300),LOC014,LOC002,27,1.10,29.70,30,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,685,Blind Van,LOC014,LOC003,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,686,Light Truck Box (CDE 4 Roda),LOC014,LOC003,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,687,Medium Truck Box (CDD 6 Roda),LOC014,LOC003,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,688,Pick Up Box (L300),LOC014,LOC003,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,689,Blind Van,LOC014,LOC004,33,1.10,36.30,37,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,690,Light Truck Box (CDE 4 Roda),LOC014,LOC004,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,691,Medium Truck Box (CDD 6 Roda),LOC014,LOC004,33,1.10,36.30,37,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,692,Pick Up Box (L300),LOC014,LOC004,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,693,Blind Van,LOC014,LOC005,51,1.10,56.10,57,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,694,Light Truck Box (CDE 4 Roda),LOC014,LOC005,45,1.10,49.50,50,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,695,Medium Truck Box (CDD 6 Roda),LOC014,LOC005,51,1.10,56.10,57,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,696,Pick Up Box (L300),LOC014,LOC005,43,1.10,47.30,48,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,697,Blind Van,LOC014,LOC006,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,698,Light Truck Box (CDE 4 Roda),LOC014,LOC006,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,699,Medium Truck Box (CDD 6 Roda),LOC014,LOC006,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,700,Pick Up Box (L300),LOC014,LOC006,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,701,Blind Van,LOC014,LOC007,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,702,Light Truck Box (CDE 4 Roda),LOC014,LOC007,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,703,Medium Truck Box (CDD 6 Roda),LOC014,LOC007,28,1.10,30.80,31,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,704,Pick Up Box (L300),LOC014,LOC007,23,1.10,25.30,26,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,705,Blind Van,LOC014,LOC008,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,706,Light Truck Box (CDE 4 Roda),LOC014,LOC008,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,707,Medium Truck Box (CDD 6 Roda),LOC014,LOC008,29,1.10,31.90,32,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,708,Pick Up Box (L300),LOC014,LOC008,24,1.10,26.40,27,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,709,Blind Van,LOC014,LOC009,42,1.10,46.20,47,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,710,Light Truck Box (CDE 4 Roda),LOC014,LOC009,37,1.10,40.70,41,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,711,Medium Truck Box (CDD 6 Roda),LOC014,LOC009,42,1.10,46.20,47,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,712,Pick Up Box (L300),LOC014,LOC009,35,1.10,38.50,39,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,713,Blind Van,LOC014,LOC010,30,1.10,33.00,33,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,714,Light Truck Box (CDE 4 Roda),LOC014,LOC010,26,1.10,28.60,29,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,715,Medium Truck Box (CDD 6 Roda),LOC014,LOC010,30,1.10,33.00,33,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,716,Pick Up Box (L300),LOC014,LOC010,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,717,Blind Van,LOC014,LOC011,62,1.10,68.20,69,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,718,Light Truck Box (CDE 4 Roda),LOC014,LOC011,62,1.10,68.20,69,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,719,Medium Truck Box (CDD 6 Roda),LOC014,LOC011,62,1.10,68.20,69,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,720,Pick Up Box (L300),LOC014,LOC011,62,1.10,68.20,69,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,721,Blind Van,LOC014,LOC012,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,722,Light Truck Box (CDE 4 Roda),LOC014,LOC012,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,723,Medium Truck Box (CDD 6 Roda),LOC014,LOC012,6,1.10,6.60,7,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,724,Pick Up Box (L300),LOC014,LOC012,5,1.10,5.50,6,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,725,Blind Van,LOC014,LOC013,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,726,Light Truck Box (CDE 4 Roda),LOC014,LOC013,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,727,Medium Truck Box (CDD 6 Roda),LOC014,LOC013,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY
+plus_10pct,travel_matrix_by_vehicle_type.csv,728,Pick Up Box (L300),LOC014,LOC013,25,1.10,27.50,28,ROUND_CEILING_TO_WHOLE_MINUTE,SIMULATION ONLY

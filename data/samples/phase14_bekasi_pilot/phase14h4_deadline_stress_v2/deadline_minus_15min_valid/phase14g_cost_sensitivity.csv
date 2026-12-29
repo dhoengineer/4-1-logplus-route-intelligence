@@ -1,0 +1,13 @@
+scenario_id,multiplier,vehicle_id,vehicle_type,fixed_cost_idr,report_label
+low_75pct,0.75,VEH001,Blind Van,56250,SIMULATION ONLY
+low_75pct,0.75,VEH002,Pick Up Box (L300),67500,SIMULATION ONLY
+low_75pct,0.75,VEH003,Light Truck Box (CDE 4 Roda),93750,SIMULATION ONLY
+low_75pct,0.75,VEH004,Medium Truck Box (CDD 6 Roda),131250,SIMULATION ONLY
+medium_100pct,1.0,VEH001,Blind Van,75000,SIMULATION ONLY
+medium_100pct,1.0,VEH002,Pick Up Box (L300),90000,SIMULATION ONLY
+medium_100pct,1.0,VEH003,Light Truck Box (CDE 4 Roda),125000,SIMULATION ONLY
+medium_100pct,1.0,VEH004,Medium Truck Box (CDD 6 Roda),175000,SIMULATION ONLY
+high_150pct,1.5,VEH001,Blind Van,112500,SIMULATION ONLY
+high_150pct,1.5,VEH002,Pick Up Box (L300),135000,SIMULATION ONLY
+high_150pct,1.5,VEH003,Light Truck Box (CDE 4 Roda),187500,SIMULATION ONLY
+high_150pct,1.5,VEH004,Medium Truck Box (CDD 6 Roda),262500,SIMULATION ONLY

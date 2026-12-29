@@ -1,0 +1,32 @@
+{
+  "report_label": "SIMULATION ONLY",
+  "source_file": "pilot_bekasi_multidrop_delivery-v2.csv",
+  "source_data_source_values": [
+    "bekasi_pilot_simulation"
+  ],
+  "location_count": 14,
+  "session_count": 6,
+  "delivery_stop_count": 25,
+  "vehicle_count": 4,
+  "observed_leg_count_including_depot_returns": 31,
+  "expected_directed_od_pairs": 182,
+  "actual_directed_od_pairs": 182,
+  "matrix_complete": true,
+  "detour_factor_median_calibrated_from_observed_legs": 1.5334,
+  "global_median_speed_kmh_from_observed_legs": 10.615,
+  "vehicle_type_median_speeds_kmh": {
+    "Blind Van": 10.327,
+    "Light Truck Box (CDE 4 Roda)": 11.727,
+    "Medium Truck Box (CDD 6 Roda)": 10.25,
+    "Pick Up Box (L300)": 12.316
+  },
+  "availability_template_rows": 8,
+  "availability_confirmed_rows": 0,
+  "fixed_costs_provided": false,
+  "optimizer_ready": false,
+  "blockers": [
+    "Vehicle availability by session/shift has not been confirmed.",
+    "Fixed vehicle/shift costs are not present in the scenario source.",
+    "Missing OD distances/durations are estimates calibrated from simulated observed legs, not verified road routing data."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "status": "DATASET_PASS_OPTIMIZER_BLOCKED",
+  "profile_counts": {
+    "locations": 14,
+    "sessions": 6,
+    "delivery_stops": 25,
+    "vehicles": 4,
+    "directed_od_pairs": 182,
+    "expected_directed_od_pairs": 182
+  },
+  "expected_bekasi_profile": {
+    "locations_14_expected": true,
+    "sessions_6_expected": true,
+    "delivery_stops_25_expected": true,
+    "vehicles_4_expected": true,
+    "directed_pairs_182_expected": true
+  },
+  "structural_errors": [],
+  "unresolved_availability_rows": 0,
+  "unresolved_fixed_cost_rows": 0,
+  "optimizer_ready": true,
+  "notes": [
+    "A complete estimated OD matrix is not verified road routing data.",
+    "Optimizer remains blocked until availability and fixed/shift costs are confirmed.",
+    "SIMULATION ONLY."
+  ]
+}

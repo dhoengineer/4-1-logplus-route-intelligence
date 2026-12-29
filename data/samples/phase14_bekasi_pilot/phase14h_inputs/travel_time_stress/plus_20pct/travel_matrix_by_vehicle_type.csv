@@ -1,0 +1,729 @@
+vehicle_type,from_location_id,to_location_id,distance_km,duration_min,duration_method,vehicle_type_median_speed_kmh_used,data_source,report_label
+Blind Van,LOC001,LOC002,5.5,34,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC002,5.5,29,observed_directed_leg_for_vehicle_type,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC002,5.5,39,observed_directed_leg_for_vehicle_type,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC002,5.5,34,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC001,LOC003,1.478,11,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC003,1.478,10,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC003,1.478,11,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC003,1.478,10,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC001,LOC004,2.0,22,observed_directed_leg_for_vehicle_type,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC004,2.0,22,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC004,2.0,22,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC004,2.0,22,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC001,LOC005,4.137,30,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC005,4.137,27,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC005,4.137,30,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC005,4.137,26,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC001,LOC006,0.251,3,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC006,0.251,3,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC006,0.251,3,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC006,0.251,3,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC001,LOC007,1.147,9,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC007,1.147,8,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC007,1.147,9,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC007,1.147,8,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC001,LOC008,2.2,16,observed_directed_leg_for_vehicle_type,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC008,2.2,16,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC008,2.2,16,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC008,2.2,16,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC001,LOC009,2.191,16,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC009,2.191,15,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC009,2.191,16,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC009,2.191,14,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC001,LOC010,0.552,5,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC010,0.552,4,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC010,0.552,5,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC010,0.552,4,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC001,LOC011,14.033,99,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC011,14.033,87,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC011,14.033,100,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC011,14.033,83,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC001,LOC012,4.6,32,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC012,4.6,32,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC012,4.6,32,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC012,4.6,32,observed_directed_leg_for_vehicle_type,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC001,LOC013,9.8,41,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC013,9.8,41,observed_directed_leg_for_vehicle_type,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC013,9.8,41,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC013,9.8,41,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC001,LOC014,4.972,35,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC001,LOC014,4.972,32,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC001,LOC014,4.972,36,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC001,LOC014,4.972,30,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC001,5.4,24,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC001,5.4,24,observed_directed_leg_for_vehicle_type,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC001,5.4,24,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC001,5.4,24,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC003,3.8,23,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC003,3.8,23,observed_directed_leg_for_vehicle_type,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC003,3.8,23,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC003,3.8,23,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC004,4.5,26,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC004,4.5,26,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC004,4.5,26,observed_directed_leg_for_vehicle_type,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC004,4.5,26,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC005,9.328,66,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC005,9.328,58,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC005,9.328,66,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC005,9.328,56,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC006,5.152,36,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC006,5.152,33,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC006,5.152,38,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC006,5.152,32,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC007,4.268,30,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC007,4.268,27,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC007,4.268,30,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC007,4.268,26,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC008,4.1,29,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC008,4.1,26,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC008,4.1,29,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC008,4.1,24,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC009,6.568,47,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC009,6.568,41,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC009,6.568,47,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC009,6.568,39,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC010,4.92,35,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC010,4.92,32,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC010,4.92,35,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC010,4.92,29,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC011,17.92,126,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC011,17.92,111,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC011,17.92,126,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC011,17.92,106,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC012,4.513,33,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC012,4.513,29,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC012,4.513,33,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC012,4.513,27,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC013,11.721,83,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC013,11.721,72,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC013,11.721,83,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC013,11.721,70,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC002,LOC014,5.361,39,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC002,LOC014,5.361,34,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC002,LOC014,5.361,39,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC002,LOC014,5.361,33,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC001,1.478,11,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC001,1.478,10,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC001,1.478,11,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC001,1.478,10,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC002,3.942,28,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC002,3.942,26,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC002,3.942,29,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC002,3.942,24,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC004,1.6,14,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC004,1.6,14,observed_directed_leg_for_vehicle_type,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC004,1.6,14,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC004,1.6,14,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC005,5.444,39,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC005,5.444,34,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC005,5.444,39,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC005,5.444,33,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC006,1.239,10,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC006,1.239,9,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC006,1.239,10,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC006,1.239,9,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC007,0.8,12,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC007,0.8,12,observed_directed_leg_for_vehicle_type,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC007,0.8,12,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC007,0.8,12,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC008,0.247,3,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC008,0.247,3,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC008,0.247,3,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC008,0.247,3,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC009,2.939,22,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC009,2.939,20,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC009,2.939,22,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC009,2.939,18,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC010,0.978,8,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC010,0.978,8,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC010,0.978,8,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC010,0.978,6,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC011,14.845,105,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC011,14.845,92,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC011,14.845,105,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC011,14.845,88,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC012,3.952,28,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC012,3.952,26,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC012,3.952,29,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC012,3.952,24,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC013,10.333,74,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC013,10.333,64,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC013,10.333,74,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC013,10.333,62,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC003,LOC014,4.68,34,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC003,LOC014,4.68,29,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC003,LOC014,4.68,34,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC003,LOC014,4.68,28,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC001,1.247,10,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC001,1.247,9,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC001,1.247,10,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC001,1.247,9,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC002,4.721,34,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC002,4.721,30,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC002,4.721,34,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC002,4.721,28,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC003,1.027,8,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC003,1.027,8,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC003,1.027,9,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC003,1.027,8,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC005,4.2,27,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC005,4.2,27,observed_directed_leg_for_vehicle_type,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC005,4.2,27,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC005,4.2,27,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC006,1.9,15,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC006,1.9,15,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC006,1.9,15,observed_directed_leg_for_vehicle_type,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC006,1.9,15,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC007,0.884,8,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC007,0.884,6,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC007,0.884,8,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC007,0.884,6,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC008,1.2,18,observed_directed_leg_for_vehicle_type,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC008,1.2,18,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC008,1.2,18,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC008,1.2,18,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC009,1.937,15,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC009,1.937,12,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC009,1.937,15,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC009,1.937,12,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC010,0.771,6,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC010,0.771,5,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC010,0.771,6,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC010,0.771,5,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC011,13.819,98,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC011,13.819,86,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC011,13.819,98,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC011,13.819,82,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC012,4.905,35,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC012,4.905,32,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC012,4.905,35,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC012,4.905,29,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC013,10.95,77,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC013,10.95,69,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC013,10.95,78,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC013,10.95,65,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC004,LOC014,5.585,40,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC004,LOC014,5.585,35,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC004,LOC014,5.585,40,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC004,LOC014,5.585,34,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC001,3.9,23,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC001,3.9,23,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC001,3.9,23,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC001,3.9,23,observed_directed_leg_for_vehicle_type,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC002,9.328,66,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC002,9.328,58,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC002,9.328,66,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC002,9.328,56,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC003,5.444,39,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC003,5.444,34,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC003,5.444,39,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC003,5.444,33,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC004,4.61,33,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC004,4.61,29,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC004,4.61,33,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC004,4.61,28,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC006,3.6,22,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC006,3.6,22,observed_directed_leg_for_vehicle_type,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC006,3.6,22,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC006,3.6,22,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC007,5.142,36,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC007,5.142,33,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC007,5.142,38,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC007,5.142,32,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC008,5.254,38,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC008,5.254,33,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC008,5.254,38,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC008,5.254,32,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC009,2.94,22,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC009,2.94,20,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC009,2.94,22,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC009,2.94,18,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC010,4.496,33,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC010,4.496,29,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC010,4.496,33,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC010,4.496,27,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC011,10.512,75,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC011,10.512,65,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC011,10.512,75,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC011,10.512,63,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC012,8.295,59,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC012,8.295,52,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC012,8.295,59,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC012,8.295,50,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC013,11.87,83,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC013,11.87,74,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC013,11.87,84,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC013,11.87,70,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC005,LOC014,8.622,62,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC005,LOC014,8.622,54,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC005,LOC014,8.622,62,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC005,LOC014,8.622,52,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC001,1.45,11,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC001,1.45,10,observed_directed_leg_for_vehicle_type,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC001,1.45,11,observed_directed_leg_for_vehicle_type,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC001,1.45,11,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC002,5.152,36,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC002,5.152,33,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC002,5.152,38,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC002,5.152,32,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC003,1.239,10,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC003,1.239,9,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC003,1.239,10,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC003,1.239,9,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC004,1.143,9,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC004,1.143,8,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC004,1.143,9,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC004,1.143,8,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC005,4.38,32,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC005,4.38,28,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC005,4.38,32,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC005,4.38,27,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC007,0.909,8,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC007,0.909,6,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC007,0.909,8,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC007,0.909,6,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC008,1.161,9,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC008,1.161,8,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC008,1.161,9,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC008,1.161,8,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC009,2.333,17,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC009,2.333,15,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC009,2.333,17,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC009,2.333,15,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC010,0.383,4,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC010,0.383,3,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC010,0.383,4,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC010,0.383,3,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC011,14.22,100,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC011,14.22,88,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC011,14.22,101,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC011,14.22,84,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC012,4.261,30,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC012,4.261,27,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC012,4.261,30,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC012,4.261,26,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC013,9.873,70,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC013,9.873,62,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC013,9.873,70,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC013,9.873,59,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC006,LOC014,4.826,35,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC006,LOC014,4.826,30,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC006,LOC014,4.826,35,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC006,LOC014,4.826,29,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC001,1.147,9,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC001,1.147,8,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC001,1.147,9,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC001,1.147,8,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC002,4.1,33,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC002,4.1,33,observed_directed_leg_for_vehicle_type,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC002,4.1,33,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC002,4.1,33,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC003,0.331,3,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC003,0.331,3,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC003,0.331,3,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC003,0.331,3,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC004,0.884,8,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC004,0.884,6,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC004,0.884,8,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC004,0.884,6,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC005,5.142,36,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC005,5.142,33,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC005,5.142,38,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC005,5.142,32,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC006,0.909,8,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC006,0.909,6,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC006,0.909,8,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC006,0.909,6,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC008,0.307,3,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC008,0.307,3,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC008,0.307,3,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC008,0.307,3,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC009,2.718,20,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC009,2.718,17,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC009,2.718,20,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC009,2.718,17,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC010,1.1,11,observed_directed_leg_for_vehicle_type,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC010,1.1,11,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC010,1.1,11,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC010,1.1,11,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC011,14.651,104,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC011,14.651,90,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC011,14.651,104,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC011,14.651,87,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC012,4.021,29,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC012,4.021,26,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC012,4.021,29,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC012,4.021,24,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC013,10.219,72,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC013,10.219,64,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC013,10.219,72,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC013,10.219,60,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC007,LOC014,4.71,34,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC007,LOC014,4.71,30,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC007,LOC014,4.71,34,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC007,LOC014,4.71,28,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC001,1.382,11,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC001,1.382,10,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC001,1.382,11,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC001,1.382,9,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC002,4.1,29,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC002,4.1,26,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC002,4.1,29,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC002,4.1,24,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC003,0.247,3,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC003,0.247,3,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC003,0.247,3,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC003,0.247,3,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC004,0.782,6,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC004,0.782,6,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC004,0.782,6,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC004,0.782,5,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC005,5.254,38,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC005,5.254,33,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC005,5.254,38,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC005,5.254,32,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC006,1.161,9,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC006,1.161,8,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC006,1.161,9,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC006,1.161,8,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC007,0.9,10,observed_directed_leg_for_vehicle_type,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC007,0.9,10,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC007,0.9,10,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC007,0.9,10,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC009,2.703,20,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC009,2.703,17,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC009,2.703,20,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC009,2.703,17,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC010,0.846,6,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC010,0.846,6,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC010,0.846,6,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC010,0.846,6,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC011,14.601,102,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC011,14.601,90,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC011,14.601,104,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC011,14.601,87,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC012,4.187,30,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC012,4.187,27,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC012,4.187,30,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC012,4.187,26,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC013,10.497,74,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC013,10.497,65,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC013,10.497,75,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC013,10.497,63,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC008,LOC014,4.4,29,observed_directed_leg_for_vehicle_type,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC008,LOC014,4.4,29,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC008,LOC014,4.4,29,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC008,LOC014,4.4,29,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC001,2.5,17,observed_directed_leg_for_vehicle_type,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC001,2.5,17,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC001,2.5,17,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC001,2.5,17,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC002,6.568,47,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC002,6.568,41,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC002,6.568,47,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC002,6.568,39,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC003,2.939,22,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC003,2.939,20,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC003,2.939,22,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC003,2.939,18,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC004,1.937,15,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC004,1.937,12,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC004,1.937,15,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC004,1.937,12,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC005,2.94,22,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC005,2.94,20,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC005,2.94,22,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC005,2.94,18,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC006,2.333,17,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC006,2.333,15,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC006,2.333,17,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC006,2.333,15,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC007,2.718,20,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC007,2.718,17,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC007,2.718,20,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC007,2.718,17,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC008,2.703,20,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC008,2.703,17,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC008,2.703,20,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC008,2.703,17,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC010,2.21,16,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC010,2.21,15,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC010,2.21,16,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC010,2.21,14,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC011,11.943,84,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC011,11.943,75,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC011,11.943,84,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC011,11.943,71,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC012,6.585,47,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC012,6.585,41,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC012,6.585,47,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC012,6.585,40,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC013,11.856,83,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC013,11.856,74,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC013,11.856,84,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC013,11.856,70,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC009,LOC014,7.157,51,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC009,LOC014,7.157,45,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC009,LOC014,7.157,51,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC009,LOC014,7.157,42,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC001,0.552,5,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC001,0.552,4,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC001,0.552,5,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC001,0.552,4,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC002,4.92,35,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC002,4.92,32,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC002,4.92,35,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC002,4.92,29,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC003,0.978,8,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC003,0.978,8,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC003,0.978,8,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC003,0.978,6,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC004,0.771,6,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC004,0.771,5,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC004,0.771,6,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC004,0.771,5,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC005,4.496,33,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC005,4.496,29,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC005,4.496,33,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC005,4.496,27,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC006,0.383,4,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC006,0.383,3,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC006,0.383,4,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC006,0.383,3,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC007,0.655,5,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC007,0.655,5,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC007,0.655,5,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC007,0.655,5,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC008,0.846,6,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC008,0.846,6,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC008,0.846,6,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC008,0.846,6,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC009,2.8,20,observed_directed_leg_for_vehicle_type,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC009,2.8,20,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC009,2.8,20,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC009,2.8,20,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC011,14.147,100,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC011,14.147,88,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC011,14.147,100,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC011,14.147,83,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC012,4.39,32,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC012,4.39,28,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC012,4.39,32,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC012,4.39,27,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC013,10.201,72,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC013,10.201,64,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC013,10.201,72,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC013,10.201,60,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC010,LOC014,5.004,36,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC010,LOC014,5.004,32,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC010,LOC014,5.004,36,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC010,LOC014,5.004,30,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC001,14.033,99,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC001,14.033,87,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC001,14.033,100,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC001,14.033,83,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC002,17.92,126,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC002,17.92,111,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC002,17.92,126,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC002,17.92,106,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC003,14.845,105,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC003,14.845,92,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC003,14.845,105,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC003,14.845,88,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC004,13.819,98,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC004,13.819,86,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC004,13.819,98,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC004,13.819,82,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC005,8.4,41,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC005,8.4,41,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC005,8.4,41,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC005,8.4,41,observed_directed_leg_for_vehicle_type,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC006,14.22,100,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC006,14.22,88,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC006,14.22,101,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC006,14.22,84,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC007,14.651,104,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC007,14.651,90,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC007,14.651,104,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC007,14.651,87,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC008,14.601,102,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC008,14.601,90,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC008,14.601,104,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC008,14.601,87,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC009,11.943,84,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC009,11.943,75,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC009,11.943,84,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC009,11.943,71,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC010,14.147,100,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC010,14.147,88,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC010,14.147,100,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC010,14.147,83,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC012,18.466,130,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC012,18.466,114,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC012,18.466,131,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC012,18.466,108,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC013,22.193,155,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC013,22.193,137,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC013,22.193,156,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC013,22.193,131,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC011,LOC014,18.939,134,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC011,LOC014,18.939,117,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC011,LOC014,18.939,134,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC011,LOC014,18.939,112,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC001,4.436,32,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC001,4.436,28,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC001,4.436,32,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC001,4.436,27,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC002,4.513,33,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC002,4.513,29,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC002,4.513,33,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC002,4.513,27,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC003,3.4,26,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC003,3.4,26,observed_directed_leg_for_vehicle_type,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC003,3.4,26,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC003,3.4,26,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC004,4.905,35,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC004,4.905,32,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC004,4.905,35,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC004,4.905,29,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC005,8.295,59,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC005,8.295,52,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC005,8.295,59,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC005,8.295,50,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC006,4.261,30,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC006,4.261,27,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC006,4.261,30,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC006,4.261,26,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC007,4.021,29,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC007,4.021,26,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC007,4.021,29,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC007,4.021,24,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC008,4.187,30,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC008,4.187,27,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC008,4.187,30,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC008,4.187,26,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC009,6.585,47,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC009,6.585,41,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC009,6.585,47,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC009,6.585,40,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC010,4.39,32,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC010,4.39,28,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC010,4.39,32,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC010,4.39,27,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC011,18.466,130,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC011,18.466,114,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC011,18.466,131,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC011,18.466,108,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC013,7.233,52,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC013,7.233,46,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC013,7.233,52,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC013,7.233,44,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC012,LOC014,1.5,14,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC012,LOC014,1.5,14,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC012,LOC014,1.5,14,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC012,LOC014,1.5,14,observed_directed_leg_for_vehicle_type,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC001,9.6,40,observed_directed_leg_for_vehicle_type,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC001,9.6,40,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC001,9.6,40,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC001,9.6,40,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC002,11.721,83,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC002,11.721,72,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC002,11.721,83,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC002,11.721,70,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC003,10.333,74,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC003,10.333,64,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC003,10.333,74,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC003,10.333,62,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC004,10.95,77,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC004,10.95,69,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC004,10.95,78,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC004,10.95,65,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC005,11.87,83,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC005,11.87,74,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC005,11.87,84,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC005,11.87,70,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC006,9.873,70,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC006,9.873,62,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC006,9.873,70,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC006,9.873,59,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC007,10.219,72,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC007,10.219,64,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC007,10.219,72,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC007,10.219,60,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC008,10.497,74,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC008,10.497,65,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC008,10.497,75,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC008,10.497,63,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC009,11.856,83,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC009,11.856,74,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC009,11.856,84,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC009,11.856,70,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC010,10.201,72,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC010,10.201,64,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC010,10.201,72,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC010,10.201,60,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC011,22.193,155,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC011,22.193,137,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC011,22.193,156,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC011,22.193,131,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC012,5.2,28,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC012,5.2,28,observed_directed_leg_for_vehicle_type,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC012,5.2,28,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC012,5.2,28,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC013,LOC014,6.366,45,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC013,LOC014,6.366,40,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC013,LOC014,6.366,46,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC013,LOC014,6.366,39,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC001,4.972,35,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC001,4.972,32,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC001,4.972,36,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC001,4.972,30,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC002,5.361,39,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC002,5.361,34,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC002,5.361,39,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC002,5.361,33,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC003,4.68,34,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC003,4.68,29,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC003,4.68,34,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC003,4.68,28,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC004,5.585,40,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC004,5.585,35,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC004,5.585,40,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC004,5.585,34,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC005,8.622,62,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC005,8.622,54,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC005,8.622,62,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC005,8.622,52,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC006,4.826,35,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC006,4.826,30,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC006,4.826,35,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC006,4.826,29,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC007,4.71,34,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC007,4.71,30,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC007,4.71,34,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC007,4.71,28,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC008,4.905,35,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC008,4.905,32,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC008,4.905,35,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC008,4.905,29,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC009,7.157,51,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC009,7.157,45,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC009,7.157,51,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC009,7.157,42,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC010,5.004,36,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC010,5.004,32,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC010,5.004,36,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC010,5.004,30,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC011,13.8,75,observed_directed_leg_vehicle_type_not_separated,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC011,13.8,75,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC011,13.8,75,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC011,13.8,75,observed_directed_leg_for_vehicle_type,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC012,0.881,8,distance_divided_by_vehicle_type_median_observed_speed,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC012,0.881,6,distance_divided_by_vehicle_type_median_observed_speed,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC012,0.881,8,distance_divided_by_vehicle_type_median_observed_speed,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC012,0.881,6,distance_divided_by_vehicle_type_median_observed_speed,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Blind Van,LOC014,LOC013,5.8,30,observed_directed_leg_for_vehicle_type,10.327,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Light Truck Box (CDE 4 Roda),LOC014,LOC013,5.8,30,observed_directed_leg_vehicle_type_not_separated,11.727,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Medium Truck Box (CDD 6 Roda),LOC014,LOC013,5.8,30,observed_directed_leg_vehicle_type_not_separated,10.25,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
+Pick Up Box (L300),LOC014,LOC013,5.8,30,observed_directed_leg_vehicle_type_not_separated,12.316,bekasi_pilot_estimated_synthetic,SIMULATION ONLY
