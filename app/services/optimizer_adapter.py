@@ -6,6 +6,7 @@ import math
 import re
 import shutil
 import sys
+import os
 import tempfile
 import uuid
 from datetime import datetime, timedelta
@@ -22,7 +23,11 @@ if str(SRC_ROOT) not in sys.path:
     sys.path.insert(0, str(SRC_ROOT))
 
 INPUT_ROOT = PROJECT_ROOT / "data" / "samples" / "phase14_bekasi_pilot" / "phase14g_inputs"
-RUNS_ROOT = PROJECT_ROOT / "reports" / "dashboard_runs"
+RUNS_ROOT = (
+    Path(tempfile.gettempdir()) / "logplus_dashboard_runs"
+    if os.environ.get("VERCEL")
+    else PROJECT_ROOT / "reports" / "dashboard_runs"
+)
 SESSION_PATTERN = re.compile(r"^SHD-BKS-00[1-6]$")
 VEHICLE_COLORS = {
     "VEH001": "#1e3a5f",
